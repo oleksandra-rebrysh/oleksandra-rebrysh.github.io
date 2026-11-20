@@ -1,0 +1,43 @@
+/* ==========================================================
+   THEME TOKENS — light by default, dark under [data-theme="dark"]
+   Change a colour here and it changes everywhere.
+   ========================================================== */
+:root{
+  --bg:        #FBFAF7;
+  --surface:   #FFFFFF;
+  --tint:      #F1F3F9;
+  --ink:       #15171C;
+  --muted:     #565D6D;
+  --faint:     #878E9E;
+  --line:      #E5E3DC;
+  --line-soft: #EFEDE7;
+
+  --accent:    #2A3F7E;
+  --accent-2:  #3E6B8C;
+  --warm:      #A8671A;
+  --on-accent: #FFFFFF;
+
+  --shadow: 0 1px 2px rgba(20,24,40,0.04), 0 8px 24px rgba(20,24,40,0.06);
+
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans: "Public Sans", -apple-system, "Segoe UI", sans-serif;
+  --maxw: 1080px;
+}
+
+[data-theme="dark"]{
+  --bg:        #101319;
+  --surface:   #171B23;
+  --tint:      #1C2230;
+  --ink:       #ECEEF3;
+  --muted:     #A7AEBE;
+  --faint:     #7C8497;
+  --line:      #272D39;
+  --line-soft: #1F2530;
+
+  --accent:    #93AEE8;
+  --accent-2:  #7FB4D4;
+  --warm:      #D9A45B;
+  --on-accent: #101319;
+  --shadow: 0 1px 2px rgba(0,0,0,0.30), 0 10px 28px rgba(0,0,0,0.35);
+}
+

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="__LANG__"__RTL__>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>__TITLE__</title>
+<meta name="description" content="__DESC__">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/theme.css">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/layout.css">
+<link rel="stylesheet" href="../assets/css/components.css">
+</head>
+<body>
+__NOTICE__
+<header class="site-head">
+  <a class="brand" href="about.html">Oleksandra Rebrysh<span>__ROLE__</span></a>
+  <div class="nav-right">
+    <nav>
+__NAV__
+    </nav>
+    <select class="lang-pick" id="langPick" aria-label="__LANGLABEL__">
+__LANGOPTS__
+    </select>
+    <button class="theme-btn" id="themeBtn" type="button"
+            data-label-dark="__T_DARK__" data-label-light="__T_LIGHT__">__T_DARK__</button>
+  </div>
+</header>
+
+<main>
+__BODY__
+  <div class="foot">
+    <span>__FOOT_LEFT__</span>
+    <span>__FOOT_RIGHT__</span>
+  </div>
+</main>
+
+<script src="../assets/js/theme.js"></script>
+<script src="../assets/js/nav.js"></script>
+<script src="../assets/js/lang.js"></script>
+</body>
+</html>

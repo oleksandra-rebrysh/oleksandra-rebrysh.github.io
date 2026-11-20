@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ricerca — Oleksandra Rebrysh</title>
+<meta name="description" content="Oleksandra Rebrysh — astrofisica all'INAF di Padova. Microlensing, astronomia ad alta risoluzione angolare e gli strumenti di ottica adattiva che rendono possibili queste misure.">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/theme.css">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/layout.css">
+<link rel="stylesheet" href="../assets/css/components.css">
+</head>
+<body>
+
+<header class="site-head">
+  <a class="brand" href="about.html">Oleksandra Rebrysh<span>Astrofisica · INAF Padova</span></a>
+  <div class="nav-right">
+    <nav>
+      <a class="navlink" href="about.html">Chi sono</a>
+      <a class="navlink" href="research.html">Ricerca</a>
+      <a class="navlink" href="experience.html">Esperienza</a>
+      <a class="navlink" href="cv.html">CV</a>
+      <a class="navlink" href="skills.html">Competenze</a>
+      <a class="navlink" href="publications.html">Pubblicazioni</a>
+      <a class="navlink" href="contact.html">Contatti</a>
+    </nav>
+    <select class="lang-pick" id="langPick" aria-label="Lingua">
+      <option value="../en/research.html">English</option>
+      <option value="../uk/research.html">Українська</option>
+      <option value="../es/research.html">Español</option>
+      <option value="../it/research.html" selected>Italiano</option>
+      <option value="../de/research.html">Deutsch</option>
+      <option value="../fr/research.html">Français</option>
+      <option value="../sv/research.html">Svenska</option>
+    </select>
+    <button class="theme-btn" id="themeBtn" type="button"
+            data-label-dark="Scuro" data-label-light="Chiaro">Scuro</button>
+  </div>
+</header>
+
+<main>
+
+  <div class="hero" style="grid-template-columns:1fr">
+    <div>
+      <div class="eyebrow">Ricerca</div>
+      <h1>Ciò che diventa misurabile quando l'atmosfera smette di sfocare l'immagine.</h1>
+      <p class="lede">
+        La scienza e gli strumenti sono un unico lavoro: le domande stabiliscono che cosa deve ottenere l'ottica, e l'ottica stabilisce che cosa si può misurare.
+      </p>
+    </div>
+  </div>
+
+  <section class="section first">
+    <div class="etabs">
+      <input type="radio" name="res" id="r1" checked>
+      <input type="radio" name="res" id="r2">
+      <div class="etab-bar">
+        <label for="r1">Scientifica</label>
+        <label for="r2">Progetti tecnologici e strumentali</label>
+      </div>
+      <div class="epanels">
+
+        <div class="epanel" data-r="1">
+          <figure class="figure banner-fig">
+            <img src="https://cdn.eso.org/images/screen/eso0719b.jpg" alt="Il nucleo affollato dell'ammasso globulare Omega Centauri risolto in singole stelle" loading="lazy">
+            <figcaption>
+              Il nucleo di Omega Centauri risolto in singole stelle da MAD, il dimostratore di ottica adattiva multiconiugata dell'ESO sul VLT: il tipo di campo in cui la risoluzione decide che cosa si possa misurare.
+              <span class="credit">Crediti: <a href="https://www.eso.org/public/images/eso0719b/" target="_blank" rel="noopener">ESO</a> · CC BY 4.0</span>
+            </figcaption>
+          </figure>
+
+          <div class="item" style="padding-top:0">
+            <h3>Microlensing</h3>
+            <div class="meta">La mia formazione e la direzione in cui voglio tornare</div>
+            <p class="plain">
+              Quando un oggetto massiccio passa davanti a una stella, la sua gravità curva la luce e la amplifica per un breve periodo. La forma di questa amplificazione racconta la massa che la produce.
+            </p>
+            <p class="detail">
+              Mi interessa la popolazione di lenti in sé più che la ricerca di pianeti: la statistica degli eventi, le lenti stellari e di oggetti compatti e ciò che la distribuzione degli eventi dice sulla struttura della Galassia. Nella tesi magistrale ho analizzato gli eventi osservati durante la fase IV di OGLE; in quella triennale ho determinato i parametri di sistemi lensati a partire da eventi OGLE.
+              <span class="ph">Precisa qui il problema, la survey e la collaborazione che desideri come passo successivo.</span>
+            </p>
+            <div class="tags"><span>Microlensing</span><span>OGLE-IV</span><span>Statistica degli eventi</span><span>Struttura galattica</span></div>
+          </div>
+
+          <div class="item">
+            <h3>Lensing forte da distribuzioni di massa ad anello</h3>
+            <div class="meta">2021 · Istituto di Radioastronomia, Kharkiv · ARI Heidelberg</div>
+            <p class="plain">Lensing da un anello disomogeneo con una massa centrale: una configurazione che può produrre fino a tre anelli di Einstein.</p>
+            <p class="detail"><span class="ph">Aggiungi il risultato e se ha portato a una pubblicazione.</span></p>
+            <div class="tags"><span>Lensing forte</span><span>Anelli di Einstein</span></div>
+          </div>
+
+          <div class="item">
+            <h3>Dinamica di campi stellari densi</h3>
+            <div class="meta">La scienza per cui si costruiscono gli strumenti</div>
+            <p class="plain">
+              Nel nucleo di un ammasso globulare le stelle sono così ravvicinate che da terra si confondono tra loro. Risolverle e misurarne i moti nell'arco di qualche anno rivela quale massa tenga insieme l'ammasso, compresa l'eventuale presenza di un buco nero di massa intermedia al centro.
+            </p>
+            <p class="detail">
+              Un caso di punta per l'astrometria con MCAO, insieme al bulge galattico e agli ammassi stellari extragalattici. Richiede posizioni accurate a una piccola frazione di pixel, mantenute su tutto il campo e fra epoche diverse.
+            </p>
+            <div class="tags"><span>Astrometria</span><span>Ammassi globulari</span><span>Dinamica stellare</span></div>
+          </div>
+
+          <div class="item">
+            <h3>Prevedere che cosa vedrà un telescopio</h3>
+            <div class="meta">2022 · assegno di ricerca, INAF–OAPd</div>
+            <p class="plain">Prima che un telescopio esista si può simulare ciò che registrerebbe e verificare se il progetto garantisce la scienza promessa.</p>
+            <p class="detail">Simulazioni numeriche di osservazioni con telescopi di classe ELT, a supporto della verifica delle prestazioni di MICADO. <span class="ph">Aggiungi che cosa hai simulato e che cosa è emerso.</span></p>
+            <div class="tags"><span>Simulazione</span><span>Verifica delle prestazioni</span><span>Python</span></div>
+          </div>
+        </div>
+
+        <div class="epanel" data-r="2">
+          <div class="split">
+            <div>
+              <h3 style="font-size:1.2rem">MAVIS — imager e spettrografo nel visibile assistiti da MCAO</h3>
+              <div class="meta" style="font-size:0.85rem;color:var(--faint);margin-top:5px">2022 — oggi · dottorato, poi INAF–OAPd · Adaptive Optics Facility del VLT dell'ESO, UT4</div>
+              <p class="plain">
+                MAVIS corregge l'atmosfera con otto stelle guida laser e fino a tre stelle guida naturali, fornendo immagini nel visibile circa cinquanta volte più nitide delle osservazioni limitate dal seeing: più fini di quelle di Hubble su un campo di trenta secondi d'arco.
+              </p>
+              <p class="detail">
+                Il mio dottorato è stato la progettazione e lo sviluppo del suo modulo di ottica adattiva. Accanto al progetto ottico ho determinato che cosa limita l'accuratezza astrometrica dello strumento: gli errori di figura a media frequenza spaziale lasciati dalla lucidatura, la distorsione optomeccanica statica mappata con Zemax e la distorsione nel canale del sensore di fronte d'onda su stella guida naturale, che sposta la scala di placca mentre il telescopio insegue.
+                <span class="ph">Aggiungi quali sottosistemi erano tuoi e quale fase di review hai seguito.</span>
+              </p>
+              <div class="specs">
+                <div class="spec"><div class="k">Risoluzione</div><div class="v">18 <span class="u">mas</span></div></div>
+                <div class="spec"><div class="k">Campo di vista</div><div class="v">30″ × 30″</div></div>
+                <div class="spec"><div class="k">Profondità</div><div class="v">V &gt; 29 <span class="u">mag, 1 h</span></div></div>
+                <div class="spec"><div class="k">Stelle guida laser</div><div class="v">8</div></div>
+              </div>
+              <div class="tags"><span>MCAO</span><span>Progettazione ottica</span><span>Error budget astrometrico</span><span>Zemax ZOS-API</span></div>
+              <p class="papers">
+                Articoli:
+                <a class="a-link" href="https://www.spiedigitallibrary.org/journals/Journal-of-Astronomical-Telescopes-Instruments-and-Systems/volume-11/issue-1/018002/MAVIS--the-impact-of-the-mid-spatial-frequency-figure/10.1117/1.JATIS.11.1.018002.full" target="_blank" rel="noopener">JATIS 2025</a> ·
+                <a class="a-link" href="https://spie.org/optics-photonics/presentation/Analysis-of-the-differential-distortions-in-multi-conjugate-adaptive-optics/13623-43" target="_blank" rel="noopener">SPIE 2025</a> ·
+                <a class="a-link" href="https://mavis-ao.org/" target="_blank" rel="noopener">sito del progetto</a>
+              </p>
+            </div>
+            <figure class="figure">
+              <img src="https://cdn.eso.org/images/screen/potw1618a.jpg" alt="Quattro fasci laser proiettati dall'Unit Telescope 4 del Very Large Telescope" loading="lazy">
+              <figcaption>
+                L'Adaptive Optics Facility su UT4, dove sarà collocato MAVIS: quattro fasci laser eccitano atomi di sodio a circa 90 km di quota per creare stelle guida artificiali.
+                <span class="credit">Crediti: <a href="https://www.eso.org/public/images/potw1618a/" target="_blank" rel="noopener">ESO/F. Kamphues</a> · CC BY 4.0</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="item" style="margin-top:clamp(24px,3.5vw,40px)">
+            <h3>MATTO e MiniMATTO — banchi di verifica</h3>
+            <div class="meta">2023 — oggi · progettazione ottica e realizzazione · INAF–OAPd</div>
+            <p class="plain">Un banco che riproduce il telescopio e l'atmosfera turbolenta all'interno di un laboratorio, così che uno strumento e il suo anello di controllo possano essere testati e calibrati molto prima di arrivare a Paranal.</p>
+            <p class="detail">Mi occupo della progettazione ottica e della realizzazione pratica di questi banchi, compreso il compatto MiniMATTO. <span class="ph">Aggiungi che cosa hai realizzato personalmente in ciascuno.</span></p>
+            <div class="tags"><span>AIT</span><span>Interferometria Zygo</span><span>Allineamento</span></div>
+            <p class="papers">Articoli: <a class="a-link" href="https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13097/1309730/MAVIS-the-verification-test-bench/10.1117/12.3018479.short" target="_blank" rel="noopener">SPIE 2024</a> · SPIE 2026 (MiniMATTO)</p>
+          </div>
+
+          <div class="item">
+            <h3>EKARUS</h3>
+            <div class="meta">2025 — oggi · INAF–OAPd · <span class="ph">Banco SCAO, telescopio Copernico 1,82 m, Asiago — correggi se è cambiato</span></div>
+            <p class="plain"><span class="ph">Una frase su a che cosa serve EKARUS.</span></p>
+            <p class="detail"><span class="ph">Il tuo contributo: analisi ottica, AIT, software.</span></p>
+            <div class="tags"><span>SCAO</span></div>
+          </div>
+
+          <div class="item">
+            <h3>MEZZOCIELO</h3>
+            <div class="meta">2025 — oggi · INAF–OAPd</div>
+            <p class="plain">Uno strumento costruito per coprire in una sola volta una porzione di cielo molto ampia, dove i problemi ottici sono l'opposto di quelli di MAVIS: campo enorme, correzione modesta, aberrazioni controllate su tutto il piano focale. <span class="ph">Correggi se il concetto è diverso.</span></p>
+            <p class="detail"><span class="ph">Il tuo contributo.</span></p>
+            <div class="tags"><span>Grande campo</span><span>Analisi ottica</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="foot">
+    <span>Oleksandra Rebrysh · INAF — Osservatorio Astronomico di Padova</span>
+    <span><a class="ph" href="mailto:you@inaf.it">la tua email istituzionale</a></span>
+  </div>
+</main>
+
+<script src="../assets/js/theme.js"></script>
+<script src="../assets/js/nav.js"></script>
+<script src="../assets/js/lang.js"></script>
+</body>
+</html>
