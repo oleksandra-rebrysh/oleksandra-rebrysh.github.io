@@ -8,7 +8,7 @@
 <meta name="color-scheme" content="light dark">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/theme.css">
 <link rel="stylesheet" href="../assets/css/base.css">
 <link rel="stylesheet" href="../assets/css/layout.css">
@@ -24,7 +24,6 @@
       <a class="navlink" href="research.html">Дослідження</a>
       <a class="navlink" href="experience.html">Досвід</a>
       <a class="navlink" href="cv.html">CV</a>
-      <a class="navlink" href="skills.html">Навички</a>
       <a class="navlink" href="publications.html">Публікації</a>
       <a class="navlink" href="contact.html">Контакти</a>
     </nav>
@@ -44,46 +43,105 @@
 
 <main>
 
-  <div class="hero" style="grid-template-columns:1fr">
+  <div class="hero" style="grid-template-columns:1fr; grid-template-areas:'title' 'text'">
     <div>
       <div class="eyebrow">Резюме</div>
-      <h1>Коротке CV</h1>
-      <p class="lede">Версія на одну сторінку. Повне CV з усіма публікаціями, доповідями та сертифікатами — у PDF.</p>
+      <h1>CV and skills</h1>
+      <p class="lede">Education, positions and what I can actually do. The full CV, with every publication, talk and certificate, is a PDF.</p>
     </div>
   </div>
 
   <section class="section first">
     <div class="cv-head">
-      <div><h2>Повне резюме</h2><p>PDF · <span class="ph">оновлено місяць рік</span></p></div>
+      <div><h2>Повне резюме</h2><p>PDF · updated September 2026</p></div>
       <a class="btn btn-solid" href="../assets/cv/cv.pdf" download>Завантажити PDF</a>
     </div>
 
     <div class="cv-block">
       <h3>Поточна посада</h3>
-      <div class="cv-line"><div class="cv-when">2025 —</div><div class="cv-what"><b>Технологиня (III livello)</b><span>INAF — Астрономічна обсерваторія Падуї. Оптичне проєктування й аналіз, AIT, програмне забезпечення інструментів.</span></div></div>
+      <div class="cv-line"><div class="cv-when">2025 —</div><div class="cv-what"><b>Technologist (terzo livello professionale)</b><span>INAF — Osservatorio Astronomico di Padova. “Development and optical analyses for the instrumentation with a large field of view”, scientific responsible Dr D. Greggio. Optical design and analysis, AIT and instrument software for MAVIS, EKARUS, MATTO and MEZZOCIELO. Leader of the opto-mechanical work package of EKARUS, of the optical and calibration work packages of MEZZOCIELO, and of the optical design of the MAVIS verification test bench.</span></div></div>
+    </div>
+
+    <div class="cv-block">
+      <h3>Leading roles</h3>
+      <div class="cv-line"><div class="cv-when">EKARUS</div><div class="cv-what"><b>Leader of the opto-mechanical work package</b><span>SCAO bench at the 1.82 m Copernico telescope, Asiago — with LAM and Durham University</span></div></div>
+      <div class="cv-line"><div class="cv-when">MEZZOCIELO</div><div class="cv-what"><b>Leader of the optical work package</b><span>Ultra-wide-field telescope, INAF–OAPd</span></div></div>
+      <div class="cv-line"><div class="cv-when">MEZZOCIELO</div><div class="cv-what"><b>Leader of the calibration work package</b><span>Ultra-wide-field telescope, INAF–OAPd</span></div></div>
+      <div class="cv-line"><div class="cv-when">MAVIS</div><div class="cv-what"><b>Lead of the optical design of the verification test bench</b><span>ESO VLT Adaptive Optics Facility, UT4</span></div></div>
     </div>
 
     <div class="cv-block">
       <h3>Освіта</h3>
-      <div class="cv-line"><div class="cv-when">2022 — 2025</div><div class="cv-what"><b>Доктор філософії з астрономії</b><span>Університет Падуї спільно з INAF — проєктування та розробка системи MCAO для MAVIS</span></div></div>
-      <div class="cv-line"><div class="cv-when">2020 — 2022</div><div class="cv-what"><b>Магістр астрономії та фізики, з відзнакою 100/100</b><span>Харківський національний університет імені В. Н. Каразіна — статистика мікролінзування за OGLE-IV. Найкраща студентка факультету.</span></div></div>
-      <div class="cv-line"><div class="cv-when">2016 — 2020</div><div class="cv-what"><b>Бакалавр астрономії та фізики, з відзнакою 97/100</b><span>Харківський національний університет імені В. Н. Каразіна — параметри гравітаційно лінзованих систем</span></div></div>
+      <div class="cv-line"><div class="cv-when">2022 — 2025</div><div class="cv-what"><b>Доктор філософії з астрономії</b><span>University of Padova in association with INAF. Thesis: “Design and development of a MCAO system for the next generation of astronomical instruments: MAVIS case”, supervisors Dr D. Greggio and Dr V. Viotto. <span class="award">INAF PhD fellowship</span>: “Optical design and development of a high performance adaptive optics system for next generation instrumentation onboard 8–40 m class telescopes”.</span></div></div>
+      <div class="cv-line"><div class="cv-when">2020 — 2022</div><div class="cv-what"><b>MSc Astronomy &amp; Physics, with honours, 100/100</b><span>V. N. Karazin Kharkiv National University. Thesis: “Statistical analysis of microlensing events observed during phase IV of the OGLE project”, supervisor Dr A. Sergeev. <span class="award">Best graduate of the faculty — <i>Ingenio et Moribus</i> award</span>.</span></div></div>
+      <div class="cv-line"><div class="cv-when">2016 — 2020</div><div class="cv-what"><b>BSc Astronomy &amp; Physics, with honours, 97/100</b><span>V. N. Karazin Kharkiv National University. Thesis: “Determination of the parameters of a gravitationally lensed system using OGLE microlensing event observations”, supervisor Dr A. Sergeev.</span></div></div>
     </div>
 
     <div class="cv-block">
       <h3>Попередні посади</h3>
-      <div class="cv-line"><div class="cv-when">2022</div><div class="cv-what"><b>Наукова стипендіатка</b><span>INAF–OAPd — моделювання для перевірки характеристик MICADO на ELT</span></div></div>
-      <div class="cv-line"><div class="cv-when">2021</div><div class="cv-what"><b>Молодша наукова співробітниця</b><span>Інститут астрономії, Харків — лінзування неоднорідним кільцем із центральною масою</span></div></div>
+      <div class="cv-line"><div class="cv-when">2022</div><div class="cv-what"><b>Research fellow (borsista)</b><span>INAF–OAPd — “Numerical simulations of observations with big telescopes”: MICADO performance verification for the ELT. Supervisor Dr M. Gullieuszik.</span></div></div>
+      <div class="cv-line"><div class="cv-when">2021</div><div class="cv-what"><b>Молодша наукова співробітниця</b><span>Institute of Astronomy, V. N. Karazin Kharkiv National University — gravitational lensing by an inhomogeneous ring-like system with a central mass. Supervisors Dr E. Bannikova and Dr K. Sysoliatina.</span></div></div>
     </div>
 
-    <div class="cv-block">
-      <h3>Коротко</h3>
-      <div class="cv-line"><div class="cv-when">Доробок</div><div class="cv-what"><b>1 рецензована стаття, 4 праці конференцій, 6 конференційних доповідей</b><span>Усі першою авторкою. <a class="a-link" href="publications.html">Повний список</a></span></div></div>
-      <div class="cv-line"><div class="cv-when">Інструменти</div><div class="cv-what"><b>MAVIS · MATTO / MiniMATTO · EKARUS · MEZZOCIELO · MICADO</b><span>Оптичне проєктування, AIT, програмне забезпечення інструментів</span></div></div>
-      <div class="cv-line"><div class="cv-when">Викладання</div><div class="cv-what"><b>Лекції із Zemax / OpticStudio, курс Ottica Applicata, Університет Падуї</b><span>Італійською мовою</span></div></div>
-      <div class="cv-line"><div class="cv-when">Організація</div><div class="cv-what"><b>Головна організаторка школи Observing with Adaptive Optics 2026</b><span>Оргкомітет 2025; воркшоп NYRIA 2024–2025</span></div></div>
-      <div class="cv-line"><div class="cv-when">Мови</div><div class="cv-what"><b>Українська (рідна) · англійська C1 · італійська B2</b><span>Іспанська та німецька A2</span></div></div>
+  </section>
+<section class="section">
+    <div class="sec-head"><h2>Навички</h2><p class="sub">Докторантура, проведена між трасуванням променів і оптичним стендом, дає незвичне поєднання: я можу скласти вимоги до інструмента, зібрати та відюстувати його, написати програму, що ним керує, і проаналізувати те, що він дає.</p></div>
+    <div class="skill-grid">
+      <div class="skill-card">
+        <h3>Оптичне проєктування та моделювання</h3>
+        <p class="note">Тут зосереджена більшість моїх публікацій.</p>
+        <div class="skill-row"><span class="skill-name">ANSYS Zemax OpticStudio<small>Послідовний і непослідовний режими; автоматизація ZOS-API на Python</small></span><span class="lvl adv">Високий рівень</span></div>
+        <div class="skill-row"><span class="skill-name">Аналіз допусків і бюджети похибок<small>Manufacturing tolerances through to astrometric performance</small></span><span class="lvl adv">Високий рівень</span></div>
+        <div class="skill-row"><span class="skill-name">Distortion, PSF, ghost and stray-light analysis<small>Field-variable distortion, mid-spatial-frequency errors, thermal analysis</small></span><span class="lvl adv">Високий рівень</span></div>
+        <div class="skill-row"><span class="skill-name">Autodesk Inventor, AutoCAD<small>3D modelling, ISO technical drawings, supplier documentation</small></span><span class="lvl mid">Робочий рівень</span></div>
+        <div class="skill-row"><span class="skill-name">OpenFilters<small>Coating and filter design</small></span><span class="lvl base">Basics</span></div>
+      </div>
+      <div class="skill-card">
+        <h3>Лабораторія та інтеграція</h3>
+        <p class="note">Руки на обладнанні, а не лише на моделі.</p>
+        <div class="skill-row"><span class="skill-name">Оптичне юстування<small>Benches, relays, wavefront-sensor channels, Coudé bench</small></span><span class="lvl adv">Високий рівень</span></div>
+        <div class="skill-row"><span class="skill-name">Інтерферометрія Zygo<small>Вимірювання поверхонь і хвильового фронту</small></span><span class="lvl adv">Високий рівень</span></div>
+        <div class="skill-row"><span class="skill-name">AIT для систем адаптивної оптики<small>Assembly, integration and test of MCAO and SCAO hardware</small></span><span class="lvl adv">Високий рівень</span></div>
+        <div class="skill-row"><span class="skill-name">Transmission and reflectivity measurement<small>Filters, telescope optics, spectrometer numerical aperture</small></span><span class="lvl adv">Високий рівень</span></div>
+      </div>
+      <div class="skill-card">
+        <h3>Програмування</h3>
+        <p class="note">Керування інструментами, конвеєри обробки та аналіз.</p>
+        <div class="skill-row"><span class="skill-name">Python<small>Data science, machine learning, ZOS-API, analysis pipelines</small></span><span class="lvl adv">Впевнений рівень</span></div>
+        <div class="skill-row"><span class="skill-name">C / C++ and C#<small>Керування інструментом і код реального часу</small></span><span class="lvl mid">Середній рівень</span></div>
+        <div class="skill-row"><span class="skill-name">Wolfram Mathematica, Mathcad<small>Аналітичне моделювання</small></span><span class="lvl mid">Середній рівень</span></div>
+        <div class="skill-row"><span class="skill-name">Bash, JavaScript, HTML / CSS<small>Scripting and web</small></span><span class="lvl base">Junior</span></div>
+        <div class="skill-row"><span class="skill-name">Docker, Git, GitHub, GitLab, Jupyter, LaTeX<small>Linux і Windows</small></span><span class="lvl mid">Робочий рівень</span></div>
+      </div>
+      <div class="skill-card">
+        <h3>Спостереження та дані</h3>
+        <p class="note">Від телескопа до каталогу.</p>
+        <div class="skill-row"><span class="skill-name">Робота з телескопом<small>Remote and on-site; observing plans, acquisition and post-processing</small></span><span class="lvl mid">Робочий рівень</span></div>
+        <div class="skill-row"><span class="skill-name">Віртуальна обсерваторія та архіви<small>Astroquery, ADQL/SQL, cross-matching — Gaia, SIMBAD, VizieR, OGLE</small></span><span class="lvl adv">Високий рівень</span></div>
+        <div class="skill-row"><span class="skill-name">Інструменти аналізу<small>GALFIT, SAOImage DS9, TOPCAT, Aladin, SimCADO</small></span><span class="lvl mid">Робочий рівень</span></div>
+        <div class="skill-row"><span class="skill-name">Машинне навчання<small>Сертифікати: INAF–IASF Мілан 2024; Мачерата 2022</small></span><span class="lvl mid">Робочий рівень</span></div>
+      </div>
     </div>
+  </section>
+
+  <section class="section">
+    <div class="band">
+      <div class="sec-head"><h2>Мови</h2></div>
+      <div class="lang-row">
+        <div class="lang"><b>Українська</b><span class="meter top"><i style="width:100%"></i></span><span class="cefr">Рідна</span></div>
+        <div class="lang"><b>Англійська</b><span class="meter top"><i style="width:78%"></i></span><span class="cefr">C1</span></div>
+        <div class="lang"><b>Італійська</b><span class="meter mid"><i style="width:62%"></i></span><span class="cefr">B2</span></div>
+        <div class="lang"><b>Іспанська</b><span class="meter mid"><i style="width:46%"></i></span><span class="cefr">B1</span></div>
+        <div class="lang"><b>Німецька</b><span class="meter low"><i style="width:30%"></i></span><span class="cefr">A2</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="sec-head"><h2>Навчання та курси</h2></div>
+    <div class="tl"><div class="tl-when">Dec 2024</div><div><div class="tl-title">Оптична інженерія</div><div class="tl-org">Університет Колорадо в Боулдері</div></div></div>
+    <div class="tl"><div class="tl-when">Jan 2024</div><div><div class="tl-title">Машинне та глибинне навчання</div><div class="tl-org">INAF — IASF Мілан</div></div></div>
+    <div class="tl"><div class="tl-when">Jul 2022</div><div><div class="tl-title">Вступ до машинного навчання</div><div class="tl-org">Університет Мачерати</div></div></div>
   </section>
 
   <div class="foot">

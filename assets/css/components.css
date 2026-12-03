@@ -120,11 +120,19 @@
 .lvl.mid{ background:var(--tint); color:var(--accent); }
 .lvl.base{ background:transparent; color:var(--faint); border:1px solid var(--line); }
 
-/* three columns for six languages — two even rows */
-.lang-row{ display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:12px 30px; }
-.lang{ display:flex; justify-content:space-between; gap:10px; border-bottom:1px solid var(--line-soft); padding-bottom:8px; }
+/* language levels: name · bar · CEFR label */
+.lang-row{ display:grid; grid-template-columns:1fr; gap:0; max-width:520px; }
+.lang{
+  display:grid; grid-template-columns:120px 1fr 52px; align-items:center; gap:16px;
+  padding:10px 0; border-bottom:1px solid var(--line-soft);
+}
+.lang:last-child{ border-bottom:0; }
 .lang b{ font-weight:600; font-size:0.95rem; }
-.lang span{ font-size:0.85rem; color:var(--faint); }
+.lang .meter{ height:9px; border-radius:999px; background:var(--line); overflow:hidden; display:block; }
+.lang .meter > i{ display:block; height:100%; border-radius:999px; background:var(--accent); }
+.lang .meter.mid > i{ background:var(--accent-2); }
+.lang .meter.low > i{ background:var(--warm); }
+.lang .cefr{ font-size:0.85rem; color:var(--faint); text-align:right; white-space:nowrap; }
 
 /* ============ SPEC LIST (instrument numbers) ============ */
 /* 200px minimum → two columns inside the split, so four specs make a clean 2x2 */
@@ -177,3 +185,13 @@
   background:var(--accent); color:var(--on-accent); border-color:var(--accent);
 }
 #r1:checked ~ .epanels [data-r="1"], #r2:checked ~ .epanels [data-r="2"]{ display:block; }
+
+/* ============ AWARDS ============ */
+.award, .cv-what span.award{
+  display:inline; font-size:inherit; margin-top:0;
+  color:var(--warm); font-weight:600;
+  background:color-mix(in srgb, var(--warm) 12%, transparent);
+  border-radius:5px; padding:1px 6px; margin:0 -2px;
+  box-decoration-break:clone; -webkit-box-decoration-break:clone;
+}
+.award i{ font-style:italic; }

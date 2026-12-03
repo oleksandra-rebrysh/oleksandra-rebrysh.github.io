@@ -8,7 +8,7 @@
 <meta name="color-scheme" content="light dark">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/theme.css">
 <link rel="stylesheet" href="../assets/css/base.css">
 <link rel="stylesheet" href="../assets/css/layout.css">
@@ -24,7 +24,6 @@
       <a class="navlink" href="research.html">Forskning</a>
       <a class="navlink" href="experience.html">Erfarenhet</a>
       <a class="navlink" href="cv.html">CV</a>
-      <a class="navlink" href="skills.html">Kompetenser</a>
       <a class="navlink" href="publications.html">Publikationer</a>
       <a class="navlink" href="contact.html">Kontakt</a>
     </nav>
@@ -44,7 +43,7 @@
 
 <main>
 
-  <div class="hero" style="grid-template-columns:1fr">
+  <div class="hero" style="grid-template-columns:1fr; grid-template-areas:'title' 'text'">
     <div>
       <div class="eyebrow">Forskning</div>
       <h1>Vad som blir mätbart när atmosfären slutar sudda ut bilden.</h1>
@@ -80,17 +79,29 @@
               När ett massivt objekt passerar framför en stjärna böjer dess gravitation ljuset och förstärker det en kort stund. Formen på den ljusökningen berättar om massan som orsakar den.
             </p>
             <p class="detail">
-              Jag intresserar mig för linspopulationen i sig snarare än för planetsökning: händelsestatistiken, linser av stjärnor och kompakta objekt, och vad händelsefördelningen säger om Vintergatans struktur. I masterarbetet analyserade jag händelser från fas IV av OGLE; i kandidatarbetet bestämde jag parametrar för linsade system utifrån OGLE-händelser.
-              <span class="ph">Precisera här vilket problem, vilken kartläggning och vilket samarbete du vill ha härnäst.</span>
+              My interest is the lensing population itself rather than planet detection:
+              the statistics of events, stellar and compact-object lenses, and what the
+              event distribution says about the structure of the Galaxy. My Master's thesis
+              was a statistical analysis of the microlensing events observed during phase IV
+              of the OGLE project; my Bachelor's thesis determined the parameters of a
+              gravitationally lensed system from OGLE event observations. Both were
+              supervised by Dr A. Sergeev.
             </p>
             <div class="tags"><span>Mikrolinser</span><span>OGLE-IV</span><span>Händelsestatistik</span><span>Vintergatans struktur</span></div>
           </div>
 
           <div class="item">
             <h3>Stark linsning av ringformade massfördelningar</h3>
-            <div class="meta">2021 · Institutet för radioastronomi, Charkiv · ARI Heidelberg</div>
+            <div class="meta">2021 · Institute of Astronomy, V. N. Karazin Kharkiv National University</div>
             <p class="plain">Linsning av en inhomogen ring med en central massa — en konfiguration som kan ge upp till tre Einsteinringar.</p>
-            <p class="detail"><span class="ph">Lägg till resultatet och om det ledde till en publikation.</span></p>
+            <p class="detail">
+              I studied how the inhomogeneity of the ring and the central mass shape the
+              resulting image configuration, and the conditions under which up to three
+              Einstein rings appear. The work was carried out with Dr E. Bannikova
+              (Institute of Radio Astronomy, NASU) and Dr K. Sysoliatina (Astronomisches
+              Rechen-Institut, Heidelberg), and presented at the International Conference
+              for Young Professionals in Physics and Technology in Kharkiv.
+            </p>
             <div class="tags"><span>Stark linsning</span><span>Einsteinringar</span></div>
           </div>
 
@@ -101,17 +112,27 @@
               I kärnan av en klotformig stjärnhop står stjärnorna så tätt att de från marken flyter ihop. Löser man upp dem och mäter hur de rör sig under några år avslöjar rörelserna vilken massa som håller ihop hopen — inklusive om det sitter ett svart hål av mellanmassa i mitten.
             </p>
             <p class="detail">
-              Ett paradexempel för astrometri med MCAO, vid sidan av Vintergatans bulge och extragalaktiska stjärnhopar. Det kräver positioner med en noggrannhet på en liten bråkdel av en pixel, stabila över hela fältet och mellan epoker.
+              This is where the instrument work meets the science directly: the results of
+              my distortion analyses are used by the MAVIS astrometry team to simulate
+              observations of a globular cluster and to explore the potential detection of
+              an IMBH. Such measurements need positions good to a small fraction of a
+              pixel, sustained across the field and across epochs — which is exactly what
+              the astrometric error budget is for.
             </p>
-            <div class="tags"><span>Astrometri</span><span>Klotformiga stjärnhopar</span><span>Stjärndynamik</span></div>
+            <div class="tags"><span>Astrometri</span><span>Klotformiga stjärnhopar</span><span>Stjärndynamik</span><span>IMBH</span></div>
           </div>
 
           <div class="item">
             <h3>Att förutsäga vad ett teleskop kommer att se</h3>
-            <div class="meta">2022 · forskarstipendium, INAF–OAPd</div>
+            <div class="meta">2022 · research fellowship, INAF–OAPd · supervisor Dr M. Gullieuszik</div>
             <p class="plain">Redan innan ett teleskop finns går det att simulera vad det skulle registrera och kontrollera om konstruktionen levererar den vetenskap den lovar.</p>
-            <p class="detail">Numeriska simuleringar av observationer med teleskop i ELT-klass, till stöd för prestandaverifieringen av MICADO. <span class="ph">Lägg till vad du simulerade och vad det visade.</span></p>
-            <div class="tags"><span>Simulering</span><span>Prestandaverifiering</span><span>Python</span></div>
+            <p class="detail">
+              Numerical simulations of observations with MICADO at the ELT, carried out with
+              SimCADO. I computed limiting magnitudes from modelled PSFs in the I, Y, J, H
+              and K bands, and simulated galaxies with star-forming regions, analysing them
+              with GALFIT to recover their physical parameters.
+            </p>
+            <div class="tags"><span>Simulering</span><span>MICADO</span><span>SimCADO</span><span>GALFIT</span><span>Python</span></div>
           </div>
         </div>
 
@@ -124,8 +145,29 @@
                 MAVIS korrigerar atmosfären med åtta laserledstjärnor och upp till tre naturliga ledstjärnor, och ger bilder i synligt ljus som är ungefär femtio gånger skarpare än seeingbegränsade observationer — finare än Hubble över ett fält på trettio bågsekunder.
               </p>
               <p class="detail">
-                Min avhandling handlade om konstruktionen och utvecklingen av instrumentets adaptiva optikmodul. Vid sidan av den optiska konstruktionen tog jag fram vad som begränsar instrumentets astrometriska noggrannhet: ytformfel med medelhög rumsfrekvens som poleringen lämnar efter sig, statisk optomekanisk distorsion kartlagd i Zemax, och distorsion i vågfrontssensorns kanal för naturliga ledstjärnor, som förskjuter bildskalan medan teleskopet följer objektet.
-                <span class="ph">Lägg till vilka delsystem som var dina och vilken granskningsfas du ansvarade för.</span>
+                My PhD was the design and development of its adaptive-optics module. I
+                redesigned the NGS and LGS objectives against new requirements: the CaF2
+                element of the NGS objective was replaced because its crystalline nature
+                raised concerns for manufacturing and maintenance, keeping the focal ratio
+                and exit pupil unchanged, while the LGS objective was reworked for the
+                increase of the field of view from 17.5 to 25 arcseconds. I also
+                investigated the ghost produced by the double reflection in the LGS
+                dichroic and worked through the mitigation options; the accepted solution
+                adds a shallow curvature to one dichroic surface to de-focus the ghost, at
+                the price of some astigmatism in the NCPA budget.
+              </p>
+              <p class="detail">
+                The larger part of my work is optical performance verification: the
+                distortion caused by mid-spatial-frequency errors of the optical surfaces
+                and its field-rotation and wavelength dependencies; the distortion between
+                the NGS and science channels and the influence of the NGS asterism on the
+                plate scale in the science focal plane; and the differential distortions,
+                with their dependence on the K-mirror, the ADC and the movement of the
+                field lens. Alongside this I ran the scattered-light and ghost analyses
+                before the FDR, prepared the ISO drawings of the optical elements, handled
+                the interaction with manufacturers for quotation and selection, and
+                analysed the coating data received from suppliers with a script written for
+                the purpose.
               </p>
               <div class="specs">
                 <div class="spec"><div class="k">Upplösning</div><div class="v">18 <span class="u">mas</span></div></div>
@@ -133,7 +175,7 @@
                 <div class="spec"><div class="k">Djup</div><div class="v">V &gt; 29 <span class="u">mag, 1 tim</span></div></div>
                 <div class="spec"><div class="k">Laserledstjärnor</div><div class="v">8</div></div>
               </div>
-              <div class="tags"><span>MCAO</span><span>Optisk konstruktion</span><span>Astrometrisk felbudget</span><span>Zemax ZOS-API</span></div>
+              <div class="tags"><span>MCAO</span><span>Optisk konstruktion</span><span>Astrometrisk felbudget</span><span>Zemax ZOS-API</span><span>Coatings</span><span>ISO drawings</span></div>
               <p class="papers">
                 Artiklar:
                 <a class="a-link" href="https://www.spiedigitallibrary.org/journals/Journal-of-Astronomical-Telescopes-Instruments-and-Systems/volume-11/issue-1/018002/MAVIS--the-impact-of-the-mid-spatial-frequency-figure/10.1117/1.JATIS.11.1.018002.full" target="_blank" rel="noopener">JATIS 2025</a> ·
@@ -151,28 +193,124 @@
           </div>
 
           <div class="item" style="margin-top:clamp(24px,3.5vw,40px)">
-            <h3>MATTO och MiniMATTO — testbänkar för verifiering</h3>
-            <div class="meta">2023 — nu · optisk konstruktion och genomförande · INAF–OAPd</div>
+            <h3>MATTO, MiniMATTO and the MAVIS verification test bench</h3>
+            <div class="meta">2023 — present · INAF–OAPd</div>
             <p class="plain">En bänk som återskapar teleskopet och den turbulenta atmosfären inne i ett laboratorium, så att ett instrument och dess reglerkrets kan testas och kalibreras långt innan de når Paranal.</p>
-            <p class="detail">Jag arbetar med den optiska konstruktionen och det praktiska bygget av dessa bänkar, inklusive den kompakta MiniMATTO. <span class="ph">Lägg till vad du själv levererade i vart och ett.</span></p>
-            <div class="tags"><span>AIT</span><span>Zygo-interferometri</span><span>Injustering</span></div>
-            <p class="papers">Artiklar: <a class="a-link" href="https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13097/1309730/MAVIS-the-verification-test-bench/10.1117/12.3018479.short" target="_blank" rel="noopener">SPIE 2024</a> · SPIE 2026 (MiniMATTO)</p>
+            <p class="detail">
+              I lead the optical design of the MAVIS verification test bench and produce
+              the corresponding documentation. Earlier I designed a simple
+              SCAO bench for testing the real-time computer for MATTO and the DNU tests of
+              MAVIS, and took part in its assembly and alignment in the laboratory.
+              MiniMATTO is the compact implementation of the same idea.
+            </p>
+            <div class="tags"><span>AIT</span><span>Zygo-interferometri</span><span>Injustering</span><span>SCAO bench</span></div>
+            <p class="papers">Artiklar: <a class="a-link" href="https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13097/1309730/MAVIS-the-verification-test-bench/10.1117/12.3018479.short" target="_blank" rel="noopener">SPIE 2024</a> · SPIE 2026 (MiniMATTO) · SPIE 2024 (MATTO, 130973F)</p>
           </div>
 
           <div class="item">
             <h3>EKARUS</h3>
-            <div class="meta">2025 — nu · INAF–OAPd · <span class="ph">SCAO-bänk, Copernico 1,82 m, Asiago — ändra om det stämmer illa</span></div>
-            <p class="plain"><span class="ph">En mening om vad EKARUS är till för.</span></p>
-            <p class="detail"><span class="ph">Ditt bidrag: optisk analys, AIT, programvara.</span></p>
-            <div class="tags"><span>SCAO</span></div>
+            <div class="meta">2025 — present · INAF–OAPd, with LAM and Durham University · Copernico 1.82 m, Asiago</div>
+            <p class="plain">
+              PAPYRUS, a SCAO bench built around a pyramid wavefront sensor, moved to the
+              Coudé room of the Copernico telescope ahead of the upgrade of the 1.52 m
+              telescope at OHP — and is being substantially upgraded so that it serves not
+              only teaching but also the testing of AO technologies.
+            </p>
+            <p class="detail">
+              The different F/# of the two telescopes made several steps necessary. I
+              measured the transmission of the Copernico telescope and of the Coudé bench
+              in the NIR: I prepared the observing plan for night measurements with standard
+              stars and the pipeline to process the data, and when the weather made that
+              impossible, carried out the measurements in daytime with a white-light source
+              while the primary and tertiary mirrors were dismounted for re-coating,
+              deriving the transmission from 500 to 1600 nm. The second part is the redesign
+              of the bench against the new requirements; I set up the preliminary bench and
+              currently work on one of the wavefront-sensor channels, advising the PhD
+              student who continues the work.
+            </p>
+            <div class="tags"><span>Work package lead</span><span>SCAO</span><span>Pyramid WFS</span><span>Transmission measurement</span><span>Asiago</span></div>
           </div>
 
           <div class="item">
             <h3>MEZZOCIELO</h3>
             <div class="meta">2025 — nu · INAF–OAPd</div>
-            <p class="plain">Ett instrument byggt för att täcka en mycket stor del av himlen på en gång, där de optiska problemen är motsatsen till MAVIS: enormt fält, måttlig korrektion och aberrationer som hålls i schack över hela fokalplanet. <span class="ph">Ändra om konceptet ser annorlunda ut.</span></p>
-            <p class="detail"><span class="ph">Ditt bidrag.</span></p>
-            <div class="tags"><span>Vidvinkelfält</span><span>Optisk analys</span></div>
+            <p class="plain">
+              An ultra-wide-field telescope with an unusual concept: a glass sphere filled
+              with fluorine liquid captures and directs light towards roughly 900 correctors,
+              mapping almost the whole sky at once for extensive surveys.
+            </p>
+            <p class="detail">
+              The project is in its preliminary stages. I designed the first prototype in
+              Zemax — two lenses and a tube with the liquid — and produced the corresponding
+              drawings. I am also assisting another PhD student on the design of correctors
+              intended to raise the telescope's filling factor to 40%.
+            </p>
+            <div class="tags"><span>Work package lead</span><span>Vidvinkelfält</span><span>Optisk analys</span><span>Calibration</span><span>Prototype design</span></div>
+          </div>
+
+          <div class="item">
+            <h3>INGOT</h3>
+            <div class="meta">2025 — nu · INAF–OAPd</div>
+            <p class="plain">A next-generation wavefront sensor designed to address the elongation and finite distance of laser guide stars, currently under test in the laboratory in Padova.</p>
+            <p class="detail">
+              A new bench is being designed to apply aberrations with a deformable mirror
+              rather than a deformable lens. My contribution is the manufacturing
+              tolerancing of the optical elements and the ISO drawings of the components,
+              so far for the optical relay.
+            </p>
+            <div class="tags"><span>Wavefront sensing</span><span>Tolerancing</span><span>ISO drawings</span></div>
+          </div>
+
+          <div class="item">
+            <h3>PanCam</h3>
+            <div class="meta">2024 · INAF–OAPd</div>
+            <p class="plain">A panoramic camera for space applications, using a bifocal panoramic lens to reach a field of view of roughly 360° × 100°.</p>
+            <p class="detail">
+              I carried out the thermal analysis of the objective in Zemax, incorporating
+              the material CTEs and assuming titanium mechanical spacers between the lenses.
+            </p>
+            <div class="tags"><span>Thermal analysis</span><span>Space optics</span></div>
+            <p class="papers">Paper: Greggio et al., <em>SPIE Proc. 13092, 2414–2422</em> (2024)</p>
+          </div>
+
+          <div class="item">
+            <h3>Fourier transform spectrograph — on-sky testing</h3>
+            <div class="meta">Asiago Astrophysical Observatory · project led by Politecnico di Milano</div>
+            <p class="plain">Bringing a laboratory spectrograph to a telescope and proving that it works on real starlight.</p>
+            <p class="detail">
+              I ran the preliminary observation simulations for the on-sky test at Asiago
+              and developed a pipeline to obtain the PSFs, available on my
+              <a class="a-link" href="https://github.com/alphaCassi" target="_blank" rel="noopener">GitHub</a>.
+              I then assisted in aligning the spectrograph on the Coudé bench of the
+              telescope during the on-sky testing.
+            </p>
+            <div class="tags"><span>On-sky testing</span><span>Injustering</span><span>Pipelines</span></div>
+          </div>
+
+          <div class="item">
+            <h3>OceanOptics HDX spectrometer in astronomy</h3>
+            <div class="meta">Laboratory and Galileo telescope, Asiago</div>
+            <p class="plain">A compact commercial spectrometer, built for transmission and fluorescence measurements — can it do astronomy?</p>
+            <p class="detail">
+              We first measured filter transmission with it in the laboratory, then took it
+              to the Galileo telescope in Asiago for two observing campaigns to test whether
+              it can capture stellar spectra. I developed the pipeline that processes the
+              spectra and identifies spectral lines, with the code available on my
+              <a class="a-link" href="https://github.com/alphaCassi" target="_blank" rel="noopener">GitHub</a>;
+              this work is described in a paper in preparation. Between the campaigns we
+              also measured the reflectivity of the Galileo mirrors before and after
+              re-coating. Since the documentation of a commercial instrument does not
+              provide everything such a test requires, I set up an optical bench in the
+              laboratory and measured the numerical aperture of the spectrometer.
+            </p>
+            <div class="tags"><span>Spectroscopy</span><span>Laboratory measurement</span><span>Pipelines</span></div>
+          </div>
+
+          <div class="item">
+            <h3>HWO — optical design team</h3>
+            <div class="meta">INAF–OAPd</div>
+            <p class="plain">Recently joined the optical design team of the Habitable Worlds Observatory project, currently in its discussion phase.</p>
+            <div class="tags"><span>Optisk konstruktion</span></div>
           </div>
         </div>
 

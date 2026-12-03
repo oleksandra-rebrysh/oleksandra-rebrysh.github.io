@@ -8,7 +8,7 @@
 <meta name="color-scheme" content="light dark">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/theme.css">
 <link rel="stylesheet" href="../assets/css/base.css">
 <link rel="stylesheet" href="../assets/css/layout.css">
@@ -24,7 +24,6 @@
       <a class="navlink" href="research.html">Investigación</a>
       <a class="navlink" href="experience.html">Experiencia</a>
       <a class="navlink" href="cv.html">CV</a>
-      <a class="navlink" href="skills.html">Competencias</a>
       <a class="navlink" href="publications.html">Publicaciones</a>
       <a class="navlink" href="contact.html">Contacto</a>
     </nav>
@@ -44,46 +43,105 @@
 
 <main>
 
-  <div class="hero" style="grid-template-columns:1fr">
+  <div class="hero" style="grid-template-columns:1fr; grid-template-areas:'title' 'text'">
     <div>
       <div class="eyebrow">Currículum</div>
-      <h1>CV breve</h1>
-      <p class="lede">La versión de una página. El CV completo, con todas las publicaciones, charlas y certificados, está en PDF.</p>
+      <h1>CV and skills</h1>
+      <p class="lede">Education, positions and what I can actually do. The full CV, with every publication, talk and certificate, is a PDF.</p>
     </div>
   </div>
 
   <section class="section first">
     <div class="cv-head">
-      <div><h2>Currículum completo</h2><p>PDF · <span class="ph">actualizado mes año</span></p></div>
+      <div><h2>Currículum completo</h2><p>PDF · updated September 2026</p></div>
       <a class="btn btn-solid" href="../assets/cv/cv.pdf" download>Descargar PDF</a>
     </div>
 
     <div class="cv-block">
       <h3>Puesto actual</h3>
-      <div class="cv-line"><div class="cv-when">2025 —</div><div class="cv-what"><b>Tecnóloga (III livello)</b><span>INAF — Observatorio Astronómico de Padua. Diseño y análisis óptico, AIT, software de instrumentos.</span></div></div>
+      <div class="cv-line"><div class="cv-when">2025 —</div><div class="cv-what"><b>Technologist (terzo livello professionale)</b><span>INAF — Osservatorio Astronomico di Padova. “Development and optical analyses for the instrumentation with a large field of view”, scientific responsible Dr D. Greggio. Optical design and analysis, AIT and instrument software for MAVIS, EKARUS, MATTO and MEZZOCIELO. Leader of the opto-mechanical work package of EKARUS, of the optical and calibration work packages of MEZZOCIELO, and of the optical design of the MAVIS verification test bench.</span></div></div>
+    </div>
+
+    <div class="cv-block">
+      <h3>Leading roles</h3>
+      <div class="cv-line"><div class="cv-when">EKARUS</div><div class="cv-what"><b>Leader of the opto-mechanical work package</b><span>SCAO bench at the 1.82 m Copernico telescope, Asiago — with LAM and Durham University</span></div></div>
+      <div class="cv-line"><div class="cv-when">MEZZOCIELO</div><div class="cv-what"><b>Leader of the optical work package</b><span>Ultra-wide-field telescope, INAF–OAPd</span></div></div>
+      <div class="cv-line"><div class="cv-when">MEZZOCIELO</div><div class="cv-what"><b>Leader of the calibration work package</b><span>Ultra-wide-field telescope, INAF–OAPd</span></div></div>
+      <div class="cv-line"><div class="cv-when">MAVIS</div><div class="cv-what"><b>Lead of the optical design of the verification test bench</b><span>ESO VLT Adaptive Optics Facility, UT4</span></div></div>
     </div>
 
     <div class="cv-block">
       <h3>Formación</h3>
-      <div class="cv-line"><div class="cv-when">2022 — 2025</div><div class="cv-what"><b>Doctorado en Astronomía</b><span>Universidad de Padua con el INAF — diseño y desarrollo del sistema MCAO de MAVIS</span></div></div>
-      <div class="cv-line"><div class="cv-when">2020 — 2022</div><div class="cv-what"><b>Máster en Astronomía y Física, con honores 100/100</b><span>Universidad Nacional V. N. Karazin de Járkov — estadística de microlentes con OGLE-IV. Mejor estudiante de la facultad.</span></div></div>
-      <div class="cv-line"><div class="cv-when">2016 — 2020</div><div class="cv-what"><b>Grado en Astronomía y Física, con honores 97/100</b><span>Universidad Nacional V. N. Karazin de Járkov — parámetros de sistemas con lente gravitatoria</span></div></div>
+      <div class="cv-line"><div class="cv-when">2022 — 2025</div><div class="cv-what"><b>Doctorado en Astronomía</b><span>University of Padova in association with INAF. Thesis: “Design and development of a MCAO system for the next generation of astronomical instruments: MAVIS case”, supervisors Dr D. Greggio and Dr V. Viotto. <span class="award">INAF PhD fellowship</span>: “Optical design and development of a high performance adaptive optics system for next generation instrumentation onboard 8–40 m class telescopes”.</span></div></div>
+      <div class="cv-line"><div class="cv-when">2020 — 2022</div><div class="cv-what"><b>MSc Astronomy &amp; Physics, with honours, 100/100</b><span>V. N. Karazin Kharkiv National University. Thesis: “Statistical analysis of microlensing events observed during phase IV of the OGLE project”, supervisor Dr A. Sergeev. <span class="award">Best graduate of the faculty — <i>Ingenio et Moribus</i> award</span>.</span></div></div>
+      <div class="cv-line"><div class="cv-when">2016 — 2020</div><div class="cv-what"><b>BSc Astronomy &amp; Physics, with honours, 97/100</b><span>V. N. Karazin Kharkiv National University. Thesis: “Determination of the parameters of a gravitationally lensed system using OGLE microlensing event observations”, supervisor Dr A. Sergeev.</span></div></div>
     </div>
 
     <div class="cv-block">
       <h3>Puestos anteriores</h3>
-      <div class="cv-line"><div class="cv-when">2022</div><div class="cv-what"><b>Becaria de investigación</b><span>INAF–OAPd — simulaciones para la verificación de prestaciones de MICADO en el ELT</span></div></div>
-      <div class="cv-line"><div class="cv-when">2021</div><div class="cv-what"><b>Ayudante de investigación</b><span>Instituto de Astronomía, Járkov — lente por un anillo inhomogéneo con masa central</span></div></div>
+      <div class="cv-line"><div class="cv-when">2022</div><div class="cv-what"><b>Research fellow (borsista)</b><span>INAF–OAPd — “Numerical simulations of observations with big telescopes”: MICADO performance verification for the ELT. Supervisor Dr M. Gullieuszik.</span></div></div>
+      <div class="cv-line"><div class="cv-when">2021</div><div class="cv-what"><b>Ayudante de investigación</b><span>Institute of Astronomy, V. N. Karazin Kharkiv National University — gravitational lensing by an inhomogeneous ring-like system with a central mass. Supervisors Dr E. Bannikova and Dr K. Sysoliatina.</span></div></div>
     </div>
 
-    <div class="cv-block">
-      <h3>En resumen</h3>
-      <div class="cv-line"><div class="cv-when">Producción</div><div class="cv-what"><b>1 artículo con revisión por pares, 4 actas de congreso, 6 contribuciones a congresos</b><span>Todas como primera autora. <a class="a-link" href="publications.html">Lista completa</a></span></div></div>
-      <div class="cv-line"><div class="cv-when">Instrumentos</div><div class="cv-what"><b>MAVIS · MATTO / MiniMATTO · EKARUS · MEZZOCIELO · MICADO</b><span>Diseño óptico, AIT, software de instrumentos</span></div></div>
-      <div class="cv-line"><div class="cv-when">Docencia</div><div class="cv-what"><b>Clases de Zemax / OpticStudio, Ottica Applicata, Universidad de Padua</b><span>Impartido en italiano</span></div></div>
-      <div class="cv-line"><div class="cv-when">Organización</div><div class="cv-what"><b>Organizadora principal de la escuela Observing with Adaptive Optics 2026</b><span>Comité organizador 2025; taller NYRIA 2024–2025</span></div></div>
-      <div class="cv-line"><div class="cv-when">Idiomas</div><div class="cv-what"><b>Ucraniano (lengua materna) · inglés C1 · italiano B2</b><span>Español y alemán A2</span></div></div>
+  </section>
+<section class="section">
+    <div class="sec-head"><h2>Competencias</h2><p class="sub">Un doctorado repartido entre el trazado de rayos y el banco óptico deja una combinación poco común: sé especificar un instrumento, montarlo y alinearlo, escribir el software que lo controla y analizar lo que produce.</p></div>
+    <div class="skill-grid">
+      <div class="skill-card">
+        <h3>Diseño y modelado óptico</h3>
+        <p class="note">Donde se concentra la mayor parte de mis publicaciones.</p>
+        <div class="skill-row"><span class="skill-name">ANSYS Zemax OpticStudio<small>Modo secuencial y no secuencial; automatización de la ZOS-API en Python</small></span><span class="lvl adv">Avanzado</span></div>
+        <div class="skill-row"><span class="skill-name">Tolerancias y presupuestos de error<small>Manufacturing tolerances through to astrometric performance</small></span><span class="lvl adv">Avanzado</span></div>
+        <div class="skill-row"><span class="skill-name">Distortion, PSF, ghost and stray-light analysis<small>Field-variable distortion, mid-spatial-frequency errors, thermal analysis</small></span><span class="lvl adv">Avanzado</span></div>
+        <div class="skill-row"><span class="skill-name">Autodesk Inventor, AutoCAD<small>3D modelling, ISO technical drawings, supplier documentation</small></span><span class="lvl mid">Nivel práctico</span></div>
+        <div class="skill-row"><span class="skill-name">OpenFilters<small>Coating and filter design</small></span><span class="lvl base">Basics</span></div>
+      </div>
+      <div class="skill-card">
+        <h3>Laboratorio e integración</h3>
+        <p class="note">Manos en el hardware, no solo en el modelo.</p>
+        <div class="skill-row"><span class="skill-name">Alineamiento óptico<small>Benches, relays, wavefront-sensor channels, Coudé bench</small></span><span class="lvl adv">Avanzado</span></div>
+        <div class="skill-row"><span class="skill-name">Interferometría Zygo<small>Medida de superficies y de frente de onda</small></span><span class="lvl adv">Avanzado</span></div>
+        <div class="skill-row"><span class="skill-name">AIT de sistemas de óptica adaptativa<small>Assembly, integration and test of MCAO and SCAO hardware</small></span><span class="lvl adv">Avanzado</span></div>
+        <div class="skill-row"><span class="skill-name">Transmission and reflectivity measurement<small>Filters, telescope optics, spectrometer numerical aperture</small></span><span class="lvl adv">Avanzado</span></div>
+      </div>
+      <div class="skill-card">
+        <h3>Programación</h3>
+        <p class="note">Control de instrumentos, cadenas de proceso y análisis.</p>
+        <div class="skill-row"><span class="skill-name">Python<small>Data science, machine learning, ZOS-API, analysis pipelines</small></span><span class="lvl adv">Nivel sénior</span></div>
+        <div class="skill-row"><span class="skill-name">C / C++ and C#<small>Control de instrumentos y código en tiempo real</small></span><span class="lvl mid">Intermedio</span></div>
+        <div class="skill-row"><span class="skill-name">Wolfram Mathematica, Mathcad<small>Modelado analítico</small></span><span class="lvl mid">Intermedio</span></div>
+        <div class="skill-row"><span class="skill-name">Bash, JavaScript, HTML / CSS<small>Scripting and web</small></span><span class="lvl base">Junior</span></div>
+        <div class="skill-row"><span class="skill-name">Docker, Git, GitHub, GitLab, Jupyter, LaTeX<small>Linux y Windows</small></span><span class="lvl mid">Nivel práctico</span></div>
+      </div>
+      <div class="skill-card">
+        <h3>Observación y datos</h3>
+        <p class="note">Del telescopio al catálogo.</p>
+        <div class="skill-row"><span class="skill-name">Operación de telescopios<small>Remote and on-site; observing plans, acquisition and post-processing</small></span><span class="lvl mid">Nivel práctico</span></div>
+        <div class="skill-row"><span class="skill-name">Observatorio Virtual y archivos<small>Astroquery, ADQL/SQL, cross-matching — Gaia, SIMBAD, VizieR, OGLE</small></span><span class="lvl adv">Avanzado</span></div>
+        <div class="skill-row"><span class="skill-name">Herramientas de análisis<small>GALFIT, SAOImage DS9, TOPCAT, Aladin, SimCADO</small></span><span class="lvl mid">Nivel práctico</span></div>
+        <div class="skill-row"><span class="skill-name">Aprendizaje automático<small>Certificados: INAF–IASF Milán 2024; Macerata 2022</small></span><span class="lvl mid">Nivel práctico</span></div>
+      </div>
     </div>
+  </section>
+
+  <section class="section">
+    <div class="band">
+      <div class="sec-head"><h2>Idiomas</h2></div>
+      <div class="lang-row">
+        <div class="lang"><b>Ucraniano</b><span class="meter top"><i style="width:100%"></i></span><span class="cefr">Lengua materna</span></div>
+        <div class="lang"><b>Inglés</b><span class="meter top"><i style="width:78%"></i></span><span class="cefr">C1</span></div>
+        <div class="lang"><b>Italiano</b><span class="meter mid"><i style="width:62%"></i></span><span class="cefr">B2</span></div>
+        <div class="lang"><b>Español</b><span class="meter mid"><i style="width:46%"></i></span><span class="cefr">B1</span></div>
+        <div class="lang"><b>Alemán</b><span class="meter low"><i style="width:30%"></i></span><span class="cefr">A2</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="sec-head"><h2>Formación complementaria</h2></div>
+    <div class="tl"><div class="tl-when">Dec 2024</div><div><div class="tl-title">Ingeniería óptica</div><div class="tl-org">Universidad de Colorado en Boulder</div></div></div>
+    <div class="tl"><div class="tl-when">Jan 2024</div><div><div class="tl-title">Aprendizaje automático y profundo</div><div class="tl-org">INAF — IASF Milán</div></div></div>
+    <div class="tl"><div class="tl-when">Jul 2022</div><div><div class="tl-title">Introducción al aprendizaje automático</div><div class="tl-org">Universidad de Macerata</div></div></div>
   </section>
 
   <div class="foot">

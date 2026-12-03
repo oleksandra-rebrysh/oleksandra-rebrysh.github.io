@@ -8,7 +8,7 @@
 <meta name="color-scheme" content="light dark">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/theme.css">
 <link rel="stylesheet" href="../assets/css/base.css">
 <link rel="stylesheet" href="../assets/css/layout.css">
@@ -24,7 +24,6 @@
       <a class="navlink" href="research.html">Research</a>
       <a class="navlink" href="experience.html">Experience</a>
       <a class="navlink" href="cv.html">CV</a>
-      <a class="navlink" href="skills.html">Skills</a>
       <a class="navlink" href="publications.html">Publications</a>
       <a class="navlink" href="contact.html">Contact</a>
     </nav>
@@ -44,14 +43,13 @@
 
 <main>
 
-  <div class="hero" style="grid-template-columns:1fr">
+  <div class="hero" style="grid-template-columns:1fr; grid-template-areas:'title' 'text'">
     <div>
       <div class="eyebrow">Experience</div>
-      <h1>Teaching, supervising, reviewing, programming</h1>
+      <h1>Teaching, advising, reviewing, organising, programming</h1>
       <p class="lede">
-        The four strands outside the research itself — scientific and instrument work is on the
+        The strands outside the research itself — scientific and instrument work is on the
         <a class="a-link" href="research.html">Research</a> page.
-        <span class="ph">Placeholder skeletons: fill in what you want to keep, delete the rest.</span>
       </p>
     </div>
   </div>
@@ -62,70 +60,132 @@
       <input type="radio" name="exp" id="e2">
       <input type="radio" name="exp" id="e3">
       <input type="radio" name="exp" id="e4">
+      <input type="radio" name="exp" id="e5">
       <div class="etab-bar">
         <label for="e1">Teaching</label>
-        <label for="e2">Supervising</label>
+        <label for="e2">Advising</label>
         <label for="e3">Reviewing</label>
-        <label for="e4">Programming</label>
+        <label for="e4">Organising</label>
+        <label for="e5">Programming</label>
       </div>
       <div class="epanels">
 
         <div class="epanel" data-e="1">
-          <div class="sec-head"><h2>Teaching</h2><p class="sub">University teaching, schools and public lecturing.</p></div>
+          <div class="sec-head"><h2>Teaching</h2><p class="sub">University teaching, tutoring and public lecturing.</p></div>
           <div class="tl"><div class="tl-when">2024 —</div><div>
-            <div class="tl-title">Ottica Applicata — Zemax / OpticStudio lectures</div>
+            <div class="tl-title">Applied Optics — teaching assistant in astronomy</div>
             <div class="tl-org">University of Padova, Department of Physics and Astronomy · taught in Italian</div>
-            <p class="tl-body">A lecture series on optical design in OpticStudio, with the laboratory part of the course. <span class="ph">Add level, student numbers, contact hours.</span></p></div></div>
-          <div class="tl"><div class="tl-when">2026</div><div>
-            <div class="tl-title">Observing with Adaptive Optics school — lead organiser</div>
-            <div class="tl-org">International school · organising committee 2025</div>
-            <p class="tl-body"><span class="ph">Programme, number of students, anything you taught yourself.</span></p></div></div>
-          <div class="tl"><div class="tl-when">2024 — 2025</div><div>
-            <div class="tl-title">NYRIA workshop — scientific organising committee</div>
-            <div class="tl-org">Network of Young Researchers in Instrumentation for Astronomy</div></div></div>
-          <div class="tl"><div class="tl-when">2020 — 2022</div><div>
-            <div class="tl-title">Physics teaching and public lecturing</div>
-            <div class="tl-org">Secondary School No. 157 · tutoring centre · Kharkiv Planetarium</div></div></div>
+            <p class="tl-body">Lectures on optical design with ANSYS Zemax OpticStudio and support for the laboratory part of the course, within the departmental framework for integrative teaching activities (<i>attività didattica integrativa</i>). I continue to teach the course in the 2026–2027 academic year.</p></div></div>
+          <div class="tl"><div class="tl-when">2021 — 2022</div><div>
+            <div class="tl-title">Physics and mathematics tutor</div>
+            <div class="tl-org">“Studiuj w Polsce” tutoring centre, Kharkiv</div>
+            <p class="tl-body">Individual and group tutoring, preparing students for university admission programmes.</p></div></div>
+          <div class="tl"><div class="tl-when">2020 — 2021</div><div>
+            <div class="tl-title">Physics teacher</div>
+            <div class="tl-org">Kharkiv Secondary School No. 157</div>
+            <p class="tl-body">Lesson planning, physics lectures and laboratory work for secondary-school students.</p></div></div>
+          <div class="tl"><div class="tl-when">2020</div><div>
+            <div class="tl-title">Planetarium lecturer</div>
+            <div class="tl-org">J. A. Gagarin Planetarium, Kharkiv</div>
+            <p class="tl-body">Public lectures and live presentations on astronomy, space exploration and observational astrophysics.</p></div></div>
         </div>
 
         <div class="epanel" data-e="2">
-          <div class="sec-head"><h2>Supervising</h2><p class="sub">Students and junior colleagues I have supervised or co-supervised.</p></div>
-          <div class="tl"><div class="tl-when"><span class="ph">year</span></div><div>
-            <div class="tl-title"><span class="ph">Student name — MSc / BSc / internship</span></div>
-            <div class="tl-org"><span class="ph">Institution · co-supervised with …</span></div>
-            <p class="tl-body"><span class="ph">Project title and what they achieved. Name the outcome — thesis defended, paper, conference contribution.</span></p></div></div>
-          <div class="tl"><div class="tl-when"><span class="ph">year</span></div><div>
-            <div class="tl-title"><span class="ph">Second student or trainee</span></div>
-            <div class="tl-org"><span class="ph">Institution</span></div>
-            <p class="tl-body"><span class="ph">Duplicate this block for each one.</span></p></div></div>
+          <div class="sec-head"><h2>Advising</h2><p class="sub">PhD candidates I advise on the instrument projects I lead, without formal supervision.</p></div>
+          <div class="tl"><div class="tl-when">2025 —</div><div>
+            <div class="tl-title">Mohamed Yahia Bournane — MEZZOCIELO</div>
+            <div class="tl-org">INAF — Osservatorio Astronomico di Padova</div>
+            <p class="tl-body">Design and tolerancing activities for the telescope, in particular the correctors.</p></div></div>
+          <div class="tl"><div class="tl-when">2025 —</div><div>
+            <div class="tl-title">Mamoon Ashgar — EKARUS</div>
+            <div class="tl-org">INAF — Osservatorio Astronomico di Padova</div>
+            <p class="tl-body">Activities related to the EKARUS bench, including the redesign against the new requirements and the wavefront-sensor channel.</p></div></div>
         </div>
 
         <div class="epanel" data-e="3">
-          <div class="sec-head"><h2>Reviewing and refereeing</h2><p class="sub">Peer review, proposal review and panel work.</p></div>
-          <div class="tl"><div class="tl-when"><span class="ph">years</span></div><div>
-            <div class="tl-title"><span class="ph">Referee — journal name</span></div>
-            <div class="tl-org"><span class="ph">e.g. JATIS, A&amp;A, MNRAS, Applied Optics</span></div>
-            <p class="tl-body"><span class="ph">Number of reports, if you want to state it.</span></p></div></div>
-          <div class="tl"><div class="tl-when"><span class="ph">year</span></div><div>
-            <div class="tl-title"><span class="ph">Proposal or panel review</span></div>
-            <div class="tl-org"><span class="ph">Observing time, grants, or conference abstracts</span></div></div></div>
+          <div class="sec-head"><h2>Reviewing</h2><p class="sub">Peer review and thesis evaluation.</p></div>
+          <div class="tl"><div class="tl-when">Ongoing</div><div>
+            <div class="tl-title">Referee — JATIS and SPIE Optical Engineering</div>
+            <div class="tl-org">Journal of Astronomical Telescopes, Instruments, and Systems · Optical Engineering</div>
+            <p class="tl-body">Reviewing papers on adaptive optics, optical design and instrument performance.</p></div></div>
+          <div class="tl"><div class="tl-when">2026</div><div>
+            <div class="tl-title">External evaluator — PhD thesis</div>
+            <div class="tl-org">Politecnico di Milano, Department of Mechanical Engineering</div>
+            <p class="tl-body">External evaluator of the doctoral thesis of Hossein Mahmoodzadeh, enrolled in the PhD programme of the Department of Mechanical Engineering.</p></div></div>
         </div>
 
         <div class="epanel" data-e="4">
-          <div class="sec-head"><h2>Programming</h2><p class="sub">Software I have written and maintained. Tool-by-tool proficiency is on the <a class="a-link" href="skills.html">Skills</a> page.</p></div>
+          <div class="sec-head"><h2>Organising and outreach</h2><p class="sub">Schools, workshops and public events.</p></div>
+          <div class="tl"><div class="tl-when">2026</div><div>
+            <div class="tl-title">Lead organiser — Observing with Adaptive Optics school</div>
+            <div class="tl-org">Third edition · Asiago Astrophysical Observatory · 25–30 October 2026 · funded by ADONI, INAF's national adaptive optics laboratory</div>
+            <p class="tl-body">
+              An international school for PhD students and early-career researchers, held in
+              Italy for the first time after two editions at the Observatoire de
+              Haute-Provence. Around thirty participants from institutions in several
+              countries followed morning lectures on image formation through the atmosphere,
+              wavefront sensing and reconstruction, control theory, the design of adaptive
+              systems and applications of machine learning, with tutorials in which they
+              prepared observations, simulated AO systems and analysed the data. Teaching
+              was given by lecturers from six countries, with tutorials run by researchers
+              from INAF Padova and Arcetri, the University of Padova, ONERA and the
+              Laboratoire d'Astrophysique de Marseille. Lectures took place at Pennar and
+              the observations at Cima Ekar, on the EKARUS bench at the 1.82 m Copernico
+              telescope, so that the students followed every stage of an AO-assisted
+              observation from preparation to final analysis.
+            </p></div></div>
+          <div class="tl"><div class="tl-when">2025</div><div>
+            <div class="tl-title">Scientific organising committee — Observing with Adaptive Optics school</div>
+            <div class="tl-org">Second edition</div></div></div>
+          <div class="tl"><div class="tl-when">2024 — 2025</div><div>
+            <div class="tl-title">Scientific organising committee — NYRIA workshop</div>
+            <div class="tl-org">Network of Young Researchers in Instrumentation for Astronomy</div></div></div>
+          <div class="tl"><div class="tl-when">2025</div><div>
+            <div class="tl-title">Internal MAVIS MAIT workshop — organisational assistance</div>
+            <div class="tl-org">INAF — Osservatorio Astronomico di Padova · May 2025</div></div></div>
+          <div class="tl"><div class="tl-when">2024</div><div>
+            <div class="tl-title">Volunteer organiser — “Universo in tutti i sensi” astronomy festival</div>
+            <div class="tl-org">Public astronomy festival</div></div></div>
+        </div>
+
+        <div class="epanel" data-e="5">
+          <div class="sec-head"><h2>Programming</h2><p class="sub">Software I have written and maintained. Tool-by-tool proficiency is on the <a class="a-link" href="cv.html">CV</a> page.</p></div>
+          <div class="tl"><div class="tl-when">In development</div><div>
+            <div class="tl-title">Standalone tolerancing software</div>
+            <div class="tl-org">Python · connects to the optical model in Zemax OpticStudio</div>
+            <p class="tl-body">A tolerancing tool that drives the Zemax model from outside it, running faster than the built-in tolerancer and offering analyses it does not provide. It includes a manufacturing feasibility estimator built on tolerance and cost data from real optical manufacturers, so a design can be judged against what workshops will actually produce rather than against nominal limits alone.</p></div></div>
+          <div class="tl"><div class="tl-when">PhD work</div><div>
+            <div class="tl-title">Mid-spatial-frequency distortion analysis pipeline</div>
+            <div class="tl-org">Python · Zemax ZOS-API</div>
+            <p class="tl-body">The pipeline behind the astrometric error analysis of MAVIS: it propagates mid-spatial-frequency figure errors through the system and quantifies their contribution to the distortion and to the astrometric error budget, including the field-rotation and wavelength dependencies. The results are published in the refereed JATIS paper.</p></div></div>
           <div class="tl"><div class="tl-when">Ongoing</div><div>
-            <div class="tl-title">Optical analysis automation — Python and the Zemax ZOS-API</div>
-            <div class="tl-org">INAF–OAPd</div>
-            <p class="tl-body"><span class="ph">What the code does: batch tolerancing, distortion mapping, Monte-Carlo runs. Say whether others use it.</span></p></div></div>
+            <div class="tl-title">Orthonormal “Zernike” polynomials for non-circular apertures</div>
+            <div class="tl-org">Python · <a class="a-link" href="https://github.com/alphaCassi/OpticalDesignAnalyses" target="_blank" rel="noopener">OpticalDesignAnalyses</a> · also in <a class="a-link" href="https://github.com/AOtools/aotools" target="_blank" rel="noopener">AOtools</a></div>
+            <p class="tl-body">Zernike polynomials are orthonormal only over a circular pupil, yet real apertures rarely are. Following the recursive Gram–Schmidt construction of Mahajan and Dai, this implementation generates an orthonormal basis for elliptical and other non-circular pupils, builds wavefront maps with arbitrary combinations of aberrations, and fits elliptical pupils to recover aberration coefficients. I used it in the mid-spatial-frequency distortion analysis of MAVIS, generating surface figure maps for the K-mirror.</p></div></div>
           <div class="tl"><div class="tl-when">Ongoing</div><div>
-            <div class="tl-title">Instrument control and calibration pipelines</div>
-            <div class="tl-org"><span class="ph">which instrument</span></div>
-            <p class="tl-body"><span class="ph">Language, scope, and what it replaced or enabled.</span></p></div></div>
-          <div class="tl"><div class="tl-when"><span class="ph">year</span></div><div>
-            <div class="tl-title"><span class="ph">Data-analysis code for your microlensing work</span></div>
-            <div class="tl-org"><span class="ph">institution</span></div>
-            <p class="tl-body"><span class="ph">Worth listing separately — evidence that you do the science side too.</span></p></div></div>
-          <p class="row-sub" style="margin-top:14px"><span class="ph">If any of this is public, link the repository.</span></p>
+            <div class="tl-title">Dichroic coating analysis pipeline</div>
+            <div class="tl-org">Python · <a class="a-link" href="https://github.com/alphaCassi/OpticalDesignAnalyses" target="_blank" rel="noopener">OpticalDesignAnalyses</a></div>
+            <p class="tl-body">Written to verify that manufactured coatings meet specification — originally for the MAVIS LGS and NGS dichroics, but applicable to any coating. It reads supplier datasheets in several formats and plots transmission and reflection; computes the mean over a given wavelength range; measures the spectral ripple and how far it exceeds the threshold; fits the notch and returns its coefficient and FWHM, using a machine-learning fit since a notch is not always Gaussian; finds the transition region between reflection and transmission and its width; locates local minima; computes optical density; and selects the spectral resolution of the data.</p></div></div>
+          <div class="tl"><div class="tl-when">Ongoing</div><div>
+            <div class="tl-title">Plate scale variation analysis pipeline</div>
+            <div class="tl-org">Python · <a class="a-link" href="https://github.com/alphaCassi/OpticalDesignAnalyses" target="_blank" rel="noopener">PlateScale</a></div>
+            <p class="tl-body">Written for MAVIS and since generalised to any MCAO system, following the subaperture study of Negro (1984). It simulates an arbitrary NGS asterism, converts the tip-tilt wavefront error into deformable-mirror commands through the interaction matrix, and estimates the resulting displacement of stars in the science field — a full simulation of the distortion and plate-scale effects, with the individual functions usable on their own.</p></div></div>
+          <div class="tl"><div class="tl-when">Ongoing</div><div>
+            <div class="tl-title">Spectral data pipelines — Asiago campaigns</div>
+            <div class="tl-org">Python · <a class="a-link" href="https://github.com/alphaCassi" target="_blank" rel="noopener">GitHub</a></div>
+            <p class="tl-body">Processing of the spectra from the OceanOptics HDX campaigns at the Galileo telescope, with identification of spectral lines, and the PSF pipeline prepared for the on-sky testing of the Fourier transform spectrograph.</p></div></div>
+          <div class="tl"><div class="tl-when">Ongoing</div><div>
+            <div class="tl-title">Project websites — EKARUS wiki and the OAO school</div>
+            <div class="tl-org">Web development</div>
+            <p class="tl-body">I built the EKARUS wiki, including the observation scheduler used to plan time on the bench, and the website holding the tutorials of the Observing with Adaptive Optics school.</p></div></div>
+          <div class="tl"><div class="tl-when">Ongoing</div><div>
+            <div class="tl-title">Optical analysis automation — Zemax ZOS-API</div>
+            <div class="tl-org">INAF — Osservatorio Astronomico di Padova</div>
+            <p class="tl-body">Automation of the repetitive parts of optical analysis in OpticStudio from Python: batch tolerancing, distortion mapping and the generation of the analyses that feed the error budgets.</p></div></div>
+          <div class="tl"><div class="tl-when">Collaboration</div><div>
+            <div class="tl-title">AOtools</div>
+            <div class="tl-org">Open-source library for adaptive optics research, with Matthew Townson</div>
+            <p class="tl-body">Contributor — <a class="a-link" href="https://github.com/AOtools/aotools" target="_blank" rel="noopener">github.com/AOtools/aotools</a></p></div></div>
         </div>
 
       </div>

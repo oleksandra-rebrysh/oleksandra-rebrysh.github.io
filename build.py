@@ -13,7 +13,7 @@ To add a language, copy content/en.py, translate it, and add the code to LANGS.
 import importlib.util, pathlib, re, shutil, sys
 
 ROOT = pathlib.Path(__file__).parent
-PAGES = ["about", "research", "experience", "cv", "skills", "publications", "contact"]
+PAGES = ["about", "research", "experience", "cv", "publications", "contact"]
 
 # code -> (endonym, needs machine-translation notice)
 LANGS = {
