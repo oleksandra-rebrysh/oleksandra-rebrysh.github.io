@@ -85,12 +85,13 @@ body{
 .cover .src a{ color:var(--accent); }
 
 /* ---------- contents ---------- */
-.toc h2{ font-family:"Cormorant Garamond",Georgia,serif; font-size:1.5rem; margin:0 0 18px; font-weight:600; }
-.toc ol{ list-style:none; margin:0; padding:0; overflow-y:auto; }
-.toc li{ margin-bottom:2px; }
+.toc h2{ font-family:"Cormorant Garamond",Georgia,serif; font-size:1.5rem; margin:0 0 10px; font-weight:600; }
+.toc{ display:flex; flex-direction:column; }
+.toc ol{ list-style:none; margin:0; padding:0; flex:1; min-height:0; display:flex; flex-direction:column; justify-content:flex-start; }
+.toc li{ margin:0; }
 .toc button{
   width:100%; display:flex; align-items:baseline; gap:8px; background:none; border:0; cursor:pointer;
-  font:inherit; font-size:0.95rem; color:var(--ink); padding:7px 8px; margin-left:-8px;
+  font:inherit; font-size:0.9rem; color:var(--ink); padding:4px 8px; margin-left:-8px;
   text-align:left; border-radius:5px; transition:background .15s, color .15s;
 }
 .toc button:hover, .toc button:focus-visible{ background:rgba(122,75,30,.07); }
@@ -782,16 +783,30 @@ function buildLeaves(){
   });
   m.remove();
 
-  const tocPages = Math.max(1, Math.ceil(POEMS.length / TOC_PER_PAGE));
-  const pad = tocPages > 1 ? 1 : 0;                  // so a two-page contents faces itself
-  const offset = 1 + pad + tocPages;
+  // how many contents rows fit on a real page?
+  const tm = document.createElement("div");
+  tm.className = "leaf toc measure";
+  tm.innerHTML = `<h2>Зміст</h2><ol></ol>`;
+  book.appendChild(tm);
+  const tol = tm.querySelector("ol");
+  const row = `<li><button type="button"><span class="t">Мм</span><span class="dots"></span><span class="pg">00</span></button></li>`;
+  let cap = 0;
+  for (let k = 1; k <= POEMS.length; k++){
+    tol.innerHTML = row.repeat(k);
+    if (tol.scrollHeight <= tol.clientHeight + 1) cap = k; else break;
+  }
+  tm.remove();
+  if (!cap) cap = TOC_PER_PAGE;
+
+  const tocPages = Math.max(1, Math.ceil(POEMS.length / cap));
+  const per = Math.ceil(POEMS.length / tocPages);     // split evenly, so no page is half empty
+  const offset = 1 + tocPages;
   const startLeaf = []; let n = offset;
   chunks.forEach(c => { startLeaf.push(n); n += c.length; });
 
   leaves = [{kind:"cover"}];
-  if (pad) leaves.push({kind:"blank"});
   for (let t = 0; t < tocPages; t++){
-    leaves.push({kind:"toc", from: t*TOC_PER_PAGE, to: Math.min(POEMS.length,(t+1)*TOC_PER_PAGE), startLeaf});
+    leaves.push({kind:"toc", from: t*per, to: Math.min(POEMS.length,(t+1)*per), startLeaf});
   }
   POEMS.forEach((p,i) => chunks[i].forEach((c,k) =>
     leaves.push({kind:"poem", i, text:c.text, first:c.first, note: k===chunks[i].length-1 ? p.note : null})));
