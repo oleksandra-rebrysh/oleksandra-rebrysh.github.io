@@ -69,6 +69,9 @@ body{
 .poem .verse::-webkit-scrollbar{ width:6px; }
 .poem .verse::-webkit-scrollbar-thumb{ background:var(--rule); border-radius:3px; }
 
+.leaf.measure{ position:absolute; inset:0 0 0 50%; visibility:hidden; pointer-events:none; z-index:-1; }
+.poem .cont{ font-size:0.74rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:14px; }
+
 /* ---------- cover ---------- */
 .cover{ align-items:center; justify-content:center; text-align:center; gap:14px; }
 .cover .orn{ font-size:1.4rem; color:var(--accent); letter-spacing:0.5em; }
@@ -398,6 +401,347 @@ const POEMS = [
 Свіжі квіти на підвіконні…
 І забуте кохання між справ.`
   }
+  ,
+  {
+    title: "Хмільне кохання",
+    date: "",
+    text: `Чекай мене, як сонце зайде,
+Чекай, я прийду…лиш чекай…
+Чекай, де нас ніхто не знайде,
+А потім жадібно кохай…
+
+Кохай…всю ніч і аж до ранку.
+По краплі пий мене до дна.
+Нас це ж коханням на світанку
+Сп'янила росяна весна.…
+
+І ми хмільні, смішні, кохані
+У зорях тонемо щораз…
+А квіти дикого шафрану
+П'янять коханням більше нас…`
+  },
+  {
+    title: "Кохання….",
+    date: "12.02.2016",
+    text: `Кохання - це серед зими весна,
+Яка в серцях конваліями зацвітає.
+Коханню не потрібні імена.
+Щасливий той, хто віддано кохає.
+
+Кохання - це мільярди зір,
+Що світять навіть в найтемнішу ніч.
+Щоб покохати, у кохання вір,
+Воно ж без віри - марна річ.
+
+Кохання - сонце між грозових хмар;
+Тепло в найхолодніший день.
+Кохання - то прекрасний дар;
+Найцікавіше з усіх вигаданих вчень.`
+  },
+  {
+    title: "Без серця…",
+    date: "07.02.2016",
+    text: `Між нами спалені мости…
+Ця дійсність більше, ніж реальна.
+В той час, як ти збирався йти,
+Я в відповідь кивнула схвально.
+
+Між нами тисячі глибин,
+Що розділяють землю навпіл.
+А кров із зранених судин
+Тепер зливають ескулапи…
+
+І серце вирвавши з грудей,
+Не здатні більше покохати…
+Байдужі геть до всіх людей,
+Ми байдуже чекаєм страти.`
+  },
+  {
+    title: "Моя маленька стихія",
+    date: "21.11.2015",
+    text: `Торкнуся неба я рукою,
+Всміхнуся сонечку вгорі,
+Проведу погляд за водою,
+Вклонюся матінці-землі.
+        ***
+А ти мій погляд упіймаєш
+І в тих розгублених очах
+Всі таємниці прочитаєш,
+Немов ворожка при свічах.
+        ***
+І стихне раптом все навкруг,
+Лиш серця стук із твоїм в такт
+Завершить, мій коханий друг,
+Останній на сьогодні акт.`
+  },
+  {
+    title: "Ще трішки меду в чашці чаю……..",
+    date: "18.09.2015",
+    text: `Холодний вітер за вікном
+І трішки меду в чашці чаю.
+Я зігріваюся твоїм теплом
+Й тобі шепочу, що кохаю.
+
+На небі зорі. Ніч чарівна.
+І місяць-красень серед них.
+Лише тобі лишаюсь вірна
+У світі фарсерів одних.
+
+В твоїх очах відбилось сонце,
+Що світить навіть уночі,
+І, наче бравий охоронець,
+Тримає від душі ключі.
+
+Уста твої солодким чаром
+До себе кличуть знову й знов
+І сповнюють життя нектаром,
+Що називається любов.
+
+Ще трішки меду в чашці чаю,
+І плаче дощ вже за вікном,
+А я під нього засинаю
+Під твоїм лагідним крилом.`
+  },
+  {
+    title: "Любові усміх квітне раз…….",
+    date: "05.09.2015",
+    text: `Любові усміх квітне раз -
+            ще й тлінно.
+А ти зумій побачити його.
+        Кохання ж бо безцінне!
+
+Згадай луги, які цвіли весною...
+Ходили вдвох поміж високих трав
+            з тобою.
+Пісень співали голосних, сміялись.
+Між трав зелених і густих
+            в коханні ми кохались.`
+  },
+  {
+    title: "Безсмертне кохання",
+    date: "01.09.2015",
+    text: `Усі ці тисячі років
+Я думала лише про тебе…
+Безкрайнім морем з моїх снів
+Ти плив, мов білий лебідь.
+Дивився сумно в глибочінь.…
+Шукав в води спокою.…
+А поруч була моя тінь.…
+Вона завжди з тобою…
+Завжди!.. у бескінечності світів...
+В безмежжі простору земного.…
+З тобою до фаталу днів.…
+Вона бажає лиш одного…
+Їй байдуже: літати вдвох у небі,
+Згорати разом в пеклі.….
+Лиш тільки б разом - все, що треба,
+Моїй душі безсмертній.…`
+  },
+  {
+    title: "Твоя Весна",
+    date: "20.08.2015",
+    text: `Поміж дерев гуляє вітер,
+     Скидає листя до землі.
+В саду осінні пахнуть квіти...
+     А я живу в твоїй Весні...
+
+Блакитним небом обіймаю.
+     Цілую вітром весняним.
+Яскравим сонцем зігріваю.
+     Торкаю цвітом росяним.
+
+Ти мій єдиний, неповторний!
+     Безмежний Всесвіт у тобі.
+Твоя Весна звучить мінорно,
+     Та я щаслива в цій Весні.`
+  },
+  {
+    title: "Вона…..",
+    date: "10.08.2015",
+    text: `Вона вірила в кохання
+Й найсвітліші почуття.
+Несподіване ж зізнання
+Вмить змінило їй життя.
+
+Була вільна, мов синичка,
+Що літає в небесах..
+Посміхалась таємничо,
+Гріла щастя на руках.
+
+А тепер в оте кохання
+Вже не вірить, ним живе.
+З Ним в солодкім щебетанні
+Гріє щастячко нове...`
+  },
+  {
+    title: "Вона сиділа і читала книгу…..",
+    date: "29.05.2015",
+    text: `Вона сиділа і читала книгу,
+А він гортав сторінки в інтернеті;
+В його стосунках вже була відлига,
+І стало вільно в його серці.
+
+Вона ж студент-економіст,
+На парах сумно їй сидіти,
+Потрібен їй душевний ріст
+І хлопець поряд, а не теплий вітер.
+
+Вона ж у книгах відчував радість,
+Читає містику та різні детективи,
+Бувало - забувала про реальність,
+Віддавши книзі всі свої пориви.
+
+Відклавши вбік цікаву книгу,
+Зайшла швиденько в інтернет,
+І на сторінці в діалогах
+Побачила його "Привет".
+
+Не довго думаючи, відписала:
+"Привіт" і смайлик у кінці.
+Розмова довга зав'язалась -
+Аж телефон нагрівся у руці.
+
+Приємним було спілкування,
+Домовились зустрітись на наступний день,
+І їх окреме існування
+Тепер у спогадах лишень.
+
+Були знайомі ще зі школи,
+Та часто там не спілкувались.
+Він - випускник, вона ж поволі
+Закінчувала 7 клас, здавалось.
+
+Та зараз згадують разом
+Роки, що провели у школі,
+Зігрівшись усмішками, як теплом,
+І дякуючи свойй долі......`
+  },
+  {
+    title: "Ти відкрив у мені друге дихання….",
+    date: "09.05.2015",
+    text: `Ти відкрив у мені друге дихання,
+І слова твої пахли свіжістю,
+У очах твоїх інше читання,
+Що відблискує в серці ніжністю.
+
+Ти зайшов тоді іще здалеку,
+Ти тремтів увесь, як в пропасниці,
+Ти кохав мене іще змалечку,
+Та боявся у цьому зізнатися.
+
+Та тепер із тобою ми неподільні, як атоми,
+І згораєм удвох почуттями крилатими
+У обіймах палких в сяйві місяця.
+
+Ми побачили світ уже заново
+Крізь оте оксамитове марево,
+Що в коханому погляді міститься.`
+  }
+  ,
+  {
+    title: "Амбівалентність",
+    date: "26.03.2015",
+    text: `Уже давно повинна я шукати
+Альтернативу своїх почуттів.
+Немає сенсу вже чекати
+Від тебе таких теплих слів.
+
+Ненавиджу, але кохаю...
+Болить душа і серце знов.
+Моя амбівалентність убиває,
+Та ще горить в мені любов.
+
+Твій провідний мотив життя
+Для мене став таким близьким.
+Я відчуваю кожен рух твій і чуття,
+Ти ж хочеш бути вже чужим.
+
+Якби ти знав, що я іще кохаю,
+Якби переживав все те, що й я...
+Зсередини повільно помираю
+Від розуміння - більше не твоя.
+
+Патетика моя тобі байдужа,
+Все вислухавши, промовчиш...
+Шкода, що до емпатії недужа:
+Пізнала б, чим живеш і сниш.
+
+"Забудь про нього", - говорили. -
+"Ти іншого собі знайдеш.
+У хмарах не літай на крилах.
+Його уже не повернеш".
+
+Хіба ж забути можна того,
+Хто мені щастя дарував,
+Хто об'єднав наші дороги
+І вірно так мене кохав?
+
+Хіба ж було тоді кохання,
+Що й досі окриляє нас?
+І чи потрібні ті зізнання,
+Що зближували кожен раз?
+
+Можливо, ти кохаєш досі...
+Чому ж в нас різні береги?
+Чому у нас настала осінь
+І ми не маєм більш снаги?
+
+Згадай, як ми колись любили -
+Твоїм адептом я була..
+За правилами нігілізму жили..
+Згадай, скільки було тепла...
+
+Давай з'єднаємо всі наші сили!
+Забудемо образи всі..
+Будемо знов без меж щасливі
+Уже навіки, назовсім!...`
+  },
+  {
+    title: "Крокуси",
+    date: "21.03.2015",
+    text: `Крокуси маленькі
+Гарні квіточки.
+Вони такі миленькі,
+Немовби зірочки.
+
+Цвітуть ранньою весною
+І пахнуть дуже смачно.
+Вони, як я з тобою,
+Весні цій дуже вдячні.`
+  },
+  {
+    title: "Ніч",
+    date: "21.03.2015",
+    text: `Крилом своїм обійме темна ніч.
+Не блисне в небі зірка жодна.
+Не дочекалась я, та не у тому річ,
+Що ніч ось ця така холодна.
+
+Дорога йшла кудись у далечінь,
+Ховаючись в пітьмі дерев зелених,
+Що легко відкидали свою тінь
+Під сяйвом місяця шаленим.
+
+У світі все здавалось незначним,
+Не бачила я всіх чудес навкруг,
+Та все змінила зустріч з тим,
+Хто був спочатку просто друг.
+
+Мої думки тепер, немов орел,
+Так вільно в небесах літали.
+Тоді з вершин найвищих скель
+Бездумно до землі шугали.
+
+Життя було, неначе казка,
+І кожна мить прекрасною здавалась.
+Хто ж знав, що то була лиш маска?..
+Під нею щось страшне ховалось.
+
+Я йшла дорогою вузькою,
+Звернувши погляд в нічне небо.
+Блиснула зірка наді мною -
+Життя прекрасне і без тебе.`
+  }
 ];
 
 const TITLE   = "Кохання у зорях";
@@ -406,14 +750,53 @@ const NOTE    = "Вірші різних років.";
 const SRCTEXT = "poetryclub.com.ua";
 const SRCURL  = "https://www.poetryclub.com.ua/author.php?id=22794";
 
-/* --- аркуші: обкладинка, зміст, далі по одному віршу --- */
-const leaves = [];
-leaves.push({kind:"cover"});
-leaves.push({kind:"toc"});
-POEMS.forEach((p,i)=> leaves.push({kind:"poem", i}));
-if (leaves.length % 2) leaves.push({kind:"blank"});
-
 const book = document.getElementById("book");
+const TOC_PER_PAGE = 12;
+let leaves = [];
+
+/* Split each poem into as many pages as it needs, measured against a real page. */
+function buildLeaves(){
+  const m = document.createElement("div");
+  m.className = "leaf measure";
+  m.innerHTML = `<article class="poem"><h2>M</h2><div class="when">00.00.0000</div><div class="verse"></div></article>`;
+  book.appendChild(m);
+  const h2 = m.querySelector("h2"), when = m.querySelector(".when"), verse = m.querySelector(".verse");
+
+  const chunks = POEMS.map(p => {
+    const lines = p.text.split("\n");
+    const out = []; let start = 0, first = true;
+    while (start < lines.length){
+      h2.textContent = first ? p.title : p.title;
+      when.textContent = first ? (p.date || "") : "продовження";
+      let lo = 1, hi = lines.length - start, best = 1;
+      while (lo <= hi){
+        const mid = (lo + hi) >> 1;
+        verse.textContent = lines.slice(start, start + mid).join("\n");
+        if (verse.scrollHeight <= verse.clientHeight + 1){ best = mid; lo = mid + 1; }
+        else hi = mid - 1;
+      }
+      out.push({ text: lines.slice(start, start + best).join("\n"), first });
+      start += best; first = false;
+    }
+    return out;
+  });
+  m.remove();
+
+  const tocPages = Math.max(1, Math.ceil(POEMS.length / TOC_PER_PAGE));
+  const pad = tocPages > 1 ? 1 : 0;                  // so a two-page contents faces itself
+  const offset = 1 + pad + tocPages;
+  const startLeaf = []; let n = offset;
+  chunks.forEach(c => { startLeaf.push(n); n += c.length; });
+
+  leaves = [{kind:"cover"}];
+  if (pad) leaves.push({kind:"blank"});
+  for (let t = 0; t < tocPages; t++){
+    leaves.push({kind:"toc", from: t*TOC_PER_PAGE, to: Math.min(POEMS.length,(t+1)*TOC_PER_PAGE), startLeaf});
+  }
+  POEMS.forEach((p,i) => chunks[i].forEach((c,k) =>
+    leaves.push({kind:"poem", i, text:c.text, first:c.first, note: k===chunks[i].length-1 ? p.note : null})));
+  if (leaves.length % 2) leaves.push({kind:"blank"});
+}
 const posEl = document.getElementById("pos");
 const prevB = document.getElementById("prev");
 const nextB = document.getElementById("next");
@@ -434,22 +817,40 @@ function leafHTML(leaf, folio){
             </div>`;
   }
   if (leaf.kind === "toc"){
-    const items = POEMS.map((p,i)=>
-      `<li><button type="button" data-go="${i+2}">
-         <span class="t">${esc(p.title)}</span><span class="dots"></span><span class="pg">${i+3}</span>
-       </button></li>`).join("");
-    return `<div class="leaf toc"><h2>Зміст</h2><ol>${items}</ol><span class="folio">${folio}</span></div>`;
+    const items = POEMS.slice(leaf.from, leaf.to).map((p,k)=>{
+      const i = leaf.from + k, ln = leaf.startLeaf[i];
+      return `<li><button type="button" data-go="${ln}">
+         <span class="t">${esc(p.title)}</span><span class="dots"></span><span class="pg">${ln+1}</span>
+       </button></li>`;
+    }).join("");
+    return `<div class="leaf toc">${leaf.from===0?"<h2>Зміст</h2>":"<h2>&nbsp;</h2>"}<ol>${items}</ol><span class="folio">${folio}</span></div>`;
   }
   if (leaf.kind === "poem"){
     const p = POEMS[leaf.i];
+    const head = leaf.first
+      ? `<h2>${esc(p.title)}</h2>${p.date ? `<div class="when">${esc(p.date)}</div>` : ""}`
+      : `<h2>${esc(p.title)}</h2><div class="cont">продовження</div>`;
     return `<div class="leaf"><article class="poem">
-              <h2>${esc(p.title)}</h2>
-              ${p.date ? `<div class="when">${esc(p.date)}</div>` : ""}
-              <div class="verse">${esc(p.text)}</div>
-              ${p.note ? `<div class="note">${esc(p.note)}</div>` : ""}
+              ${head}
+              <div class="verse">${esc(leaf.text)}</div>
+              ${leaf.note ? `<div class="note">${esc(leaf.note)}</div>` : ""}
             </article><span class="folio">${folio}</span></div>`;
   }
   return `<div class="leaf"><span class="folio">${folio}</span></div>`;
+}
+
+/* a long poem is set a little smaller rather than cut or scrolled */
+function fitVerses(root){
+  root.querySelectorAll(".verse").forEach(v => {
+    v.style.fontSize = ""; v.style.lineHeight = "";
+    if (v.scrollHeight <= v.clientHeight + 1) return;
+    const base = parseFloat(getComputedStyle(v).fontSize);
+    for (const [f,lh] of [[.94,1.44],[.88,1.38],[.82,1.34],[.76,1.3],[.7,1.26]]){
+      v.style.fontSize = (base*f).toFixed(2) + "px";
+      v.style.lineHeight = lh;
+      if (v.scrollHeight <= v.clientHeight + 1) return;
+    }
+  });
 }
 
 let busy = false;
@@ -464,6 +865,7 @@ function paint(sp){
   const cl = book.querySelector(".corner.l"), cr = book.querySelector(".corner.r");
   cl.disabled = sp === 0;          cl.addEventListener("click", ()=>turn(-1));
   cr.disabled = sp >= spreads()-1; cr.addEventListener("click", ()=>turn(1));
+  fitVerses(book);
 }
 
 function status(sp){
@@ -500,7 +902,9 @@ function flipTo(target){
   flip.innerHTML =
     `<div class="face front">${leafHTML(frontLeaf, frontNo)}</div>` +
     `<div class="face back">${leafHTML(backLeaf, backNo)}</div>`;
+  fitVerses(book);
   book.appendChild(flip);
+  fitVerses(flip);
 
   flip.getBoundingClientRect();        // force layout so the transition runs
   requestAnimationFrame(()=> flip.classList.add("turned"));
@@ -528,7 +932,19 @@ document.addEventListener("keydown", e => {
   if (e.key === "ArrowRight" || e.key === "PageDown"){ e.preventDefault(); turn(1); }
   if (e.key === "ArrowLeft"  || e.key === "PageUp"){   e.preventDefault(); turn(-1); }
 });
-render();
+function boot(){
+  const shown = leaves[spread*2] && leaves[spread*2].kind === "poem" ? leaves[spread*2].i : null;
+  buildLeaves();
+  if (shown !== null){
+    const k = leaves.findIndex(l => l.kind === "poem" && l.i === shown && l.first);
+    if (k > -1) spread = Math.floor(k/2);
+  }
+  if (spread >= spreads()) spread = spreads()-1;
+  render();
+}
+boot();
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(boot);
+let rz; window.addEventListener("resize", () => { if (busy) return; clearTimeout(rz); rz = setTimeout(boot, 180); });
 </script>
 </body>
 </html>
