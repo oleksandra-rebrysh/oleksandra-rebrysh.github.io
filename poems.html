@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Кохання у зорях — Олександра Ребриш</title>
+<meta name="description" content="Кохання у зорях — вірші Олександри Ребриш.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Public+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F7F3E9; --paper-edge:#EDE6D6; --ink:#262019; --ink-soft:#5B5245;
+  --rule:#DCD2BD; --accent:#7A4B1E; --room:#2A2621;
+  --book-w:1100px; --page-h:min(800px,84vh);
+}
+*{ box-sizing:border-box; }
+html,body{ height:100%; }
+body{
+  margin:0; background:var(--room); color:var(--ink);
+  font-family:"Public Sans",-apple-system,"Segoe UI",sans-serif;
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  padding:26px 18px; gap:16px;
+}
+
+/* ---------- the book ---------- */
+.book{
+  width:min(var(--book-w),100%); height:var(--page-h);
+  display:grid; grid-template-columns:1fr 1fr;
+  background:var(--paper); border-radius:4px;
+  box-shadow:0 2px 6px rgba(0,0,0,.4), 0 26px 60px rgba(0,0,0,.45);
+  position:relative; perspective:2400px; overflow:hidden;
+}
+.book > .leaf{ overflow:hidden; }
+.book::after{
+  content:""; position:absolute; inset:0 calc(50% - 14px) 0 calc(50% - 14px);
+  background:linear-gradient(90deg,rgba(0,0,0,0) 0%,rgba(90,70,40,.13) 42%,rgba(90,70,40,.20) 50%,rgba(90,70,40,.13) 58%,rgba(0,0,0,0) 100%);
+  pointer-events:none;
+}
+.leaf{
+  position:relative; padding:40px clamp(26px,4vw,52px) 36px;
+  display:flex; flex-direction:column; overflow:hidden;
+}
+.leaf + .leaf{ box-shadow:inset 1px 0 0 var(--paper-edge); }
+.folio{
+  position:absolute; bottom:16px; font-size:0.72rem; letter-spacing:0.14em;
+  color:var(--ink-soft); font-variant-numeric:tabular-nums;
+}
+.leaf:nth-child(odd) .folio{ left:clamp(26px,4vw,54px); }
+.leaf:nth-child(even) .folio{ right:clamp(26px,4vw,54px); }
+
+/* ---------- a poem ---------- */
+.poem{ display:flex; flex-direction:column; height:100%; }
+.poem h2{
+  font-family:"Cormorant Garamond",Georgia,serif; font-weight:600;
+  font-size:clamp(1.3rem,2.4vw,1.72rem); line-height:1.2; margin:0 0 4px;
+}
+.poem .when{ font-size:0.74rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--accent); margin-bottom:18px; }
+.poem h2 + .verse{ margin-top:16px; }
+.poem .verse{
+  font-family:"Cormorant Garamond",Georgia,serif;
+  font-size:clamp(0.95rem,1.2vw,1.06rem); line-height:1.5; white-space:pre-line;
+  color:var(--ink); overflow-y:auto; padding-right:6px; flex:1;
+}
+.poem .note{
+  margin-top:14px; padding-top:10px; border-top:1px solid var(--rule);
+  font-size:0.78rem; line-height:1.5; color:var(--ink-soft); white-space:pre-line;
+}
+.poem .verse::-webkit-scrollbar{ width:6px; }
+.poem .verse::-webkit-scrollbar-thumb{ background:var(--rule); border-radius:3px; }
+
+/* ---------- cover ---------- */
+.cover{ align-items:center; justify-content:center; text-align:center; gap:14px; }
+.cover .orn{ font-size:1.4rem; color:var(--accent); letter-spacing:0.5em; }
+.cover h1{
+  font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-weight:600;
+  font-size:clamp(2rem,4vw,2.9rem); margin:0; line-height:1.1;
+}
+.cover .byline{ font-size:0.9rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--ink-soft); }
+.cover .note{ font-size:0.84rem; color:var(--ink-soft); max-width:34ch; line-height:1.6; }
+.cover .src{ font-size:0.8rem; }
+.cover .src a{ color:var(--accent); }
+
+/* ---------- contents ---------- */
+.toc h2{ font-family:"Cormorant Garamond",Georgia,serif; font-size:1.5rem; margin:0 0 18px; font-weight:600; }
+.toc ol{ list-style:none; margin:0; padding:0; overflow-y:auto; }
+.toc li{ margin-bottom:2px; }
+.toc button{
+  width:100%; display:flex; align-items:baseline; gap:8px; background:none; border:0; cursor:pointer;
+  font:inherit; font-size:0.95rem; color:var(--ink); padding:7px 8px; margin-left:-8px;
+  text-align:left; border-radius:5px; transition:background .15s, color .15s;
+}
+.toc button:hover, .toc button:focus-visible{ background:rgba(122,75,30,.07); }
+.toc button:hover .t, .toc button:focus-visible .t{ color:var(--accent); }
+.toc .t{ text-decoration:underline; text-decoration-color:transparent; text-underline-offset:3px; transition:text-decoration-color .15s; }
+.toc button:hover .t{ text-decoration-color:var(--accent); }
+.toc .dots{ flex:1; border-bottom:1px dotted var(--rule); transform:translateY(-3px); }
+.toc .pg{ font-size:0.82rem; color:var(--ink-soft); font-variant-numeric:tabular-nums; }
+.toc button:hover .t{ color:var(--accent); }
+
+/* ---------- page turning ---------- */
+.flip{
+  position:absolute; top:0; width:50%; height:100%;
+  transform-style:preserve-3d; transition:transform .62s cubic-bezier(.33,.02,.25,1);
+  z-index:5;
+}
+.flip.fwd{ left:50%; transform-origin:left center; }
+.flip.bwd{ left:0;   transform-origin:right center; }
+.flip.fwd.turned{ transform:rotateY(-178deg); }
+.flip.bwd.turned{ transform:rotateY(178deg); }
+.flip .face{
+  position:absolute; inset:0; backface-visibility:hidden; -webkit-backface-visibility:hidden;
+  background:var(--paper); overflow:hidden;
+}
+.flip .face.back{ transform:rotateY(180deg); }
+.flip .face > .leaf{ height:100%; }
+.flip .face::after{            /* shading that deepens towards the spine */
+  content:""; position:absolute; inset:0; pointer-events:none;
+  background:linear-gradient(90deg, rgba(60,45,20,.16), rgba(60,45,20,0) 28%);
+}
+.flip.fwd .face.front::after{ background:linear-gradient(90deg, rgba(60,45,20,.16), rgba(60,45,20,0) 28%); }
+.flip.fwd .face.back::after{  background:linear-gradient(90deg, rgba(60,45,20,0) 72%, rgba(60,45,20,.16)); }
+.flip.bwd .face.front::after{ background:linear-gradient(90deg, rgba(60,45,20,0) 72%, rgba(60,45,20,.16)); }
+.flip.bwd .face.back::after{  background:linear-gradient(90deg, rgba(60,45,20,.16), rgba(60,45,20,0) 28%); }
+
+/* click a page edge to turn, as you would a corner */
+.corner{
+  position:absolute; top:0; bottom:0; width:clamp(26px,4vw,52px); z-index:6;
+  cursor:pointer; background:transparent; border:0; padding:0;
+}
+.corner.l{ left:0; }
+.corner.r{ right:0; }
+.corner:hover{ background:linear-gradient(90deg, rgba(60,45,20,.07), rgba(60,45,20,0)); }
+.corner.r:hover{ background:linear-gradient(270deg, rgba(60,45,20,.07), rgba(60,45,20,0)); }
+.corner:disabled{ cursor:default; }
+.corner:disabled:hover{ background:transparent; }
+
+@media (prefers-reduced-motion:reduce){ .flip{ transition:none; } }
+
+/* ---------- controls ---------- */
+.controls{ display:flex; align-items:center; gap:14px; color:#C9C1B2; font-size:0.85rem; flex-wrap:wrap; justify-content:center; }
+.controls button{
+  font:inherit; cursor:pointer; color:#EDE6D6; background:rgba(255,255,255,.07);
+  border:1px solid rgba(255,255,255,.18); border-radius:999px; padding:7px 16px;
+}
+.controls button:hover{ background:rgba(255,255,255,.14); }
+.controls button:disabled{ opacity:.35; cursor:default; }
+.controls .pos{ font-variant-numeric:tabular-nums; min-width:76px; text-align:center; }
+.back{ color:#C9C1B2; font-size:0.85rem; text-decoration:none; }
+.back:hover{ color:#fff; }
+
+@media (max-width:820px){
+  :root{ --page-h:76vh; }
+  .book{ grid-template-columns:1fr; }
+  .book::after{ display:none; }
+  .book > .leaf:nth-of-type(2){ display:none; }
+  .flip{ display:none; }
+}
+@media (prefers-reduced-motion:no-preference){
+  .leaf{ animation:fade .28s ease; }
+  @keyframes fade{ from{ opacity:0 } to{ opacity:1 } }
+}
+</style>
+</head>
+<body>
+
+<div class="book" id="book" aria-live="polite"></div>
+
+<div class="controls">
+  <a class="back" href="en/about.html">← Назад на сайт</a>
+  <button id="prev" type="button">‹ Назад</button>
+  <span class="pos" id="pos"></span>
+  <button id="next" type="button">Далі ›</button>
+</div>
+
+<script>
+/* ------------------------------------------------------------------
+   Вірші. Один об'єкт — один вірш, у тому порядку, що й у книзі.
+   title — назва, date — рік або дата (можна лишити ""),
+   text  — текст вірша: розриви рядків зберігаються як є,
+   note  — виноски під віршем (необов'язково).
+   ------------------------------------------------------------------ */
+const POEMS = [
+  {
+    title: "Щось з моєї голови",
+    date: "",
+    text: `Запахом трояндових віт
+Доторкнуся твоєї душі.
+Я відкрию для тебе мій світ,
+Розіллюсь, як весняні дощі.
+
+І не скаже ніхто "Не змогла".
+Зможу все, аби поруч був ти.
+Куди б стежка моя не лягла
+Буду в серці своєму нести
+Кожну мить, де бував колись ти;
+Кожну ніч, де сиділи удвох.
+
+Знов троянди почали цвісти.
+Я до них утечу від тривог.`
+  },
+  {
+    title: "Пов'язані…. зорями",
+    date: "17.10.2016",
+    text: `(перезапис)
+
+Замерзлий лід на підвіконні...
+Розкиданий усюди одяг...
+Ми заховали зорі у долоні...
+І сидимо тепер навпроти...
+
+А ніч темнішою ставала...
+Кидав проміння тьмяне місяць...
+Розбита лампа на столі лежала...
+Пом'яті зошити... всі не на місці...
+
+Залиш усе... Хай буде... Обійми...
+І просто посиди поруч зі мною...
+Ніхто так палко не кохав, як ми...
+Ми таємницею пов'язані нічною...
+
+Залиш усе... Хай буде.. Поцілуй...
+І пригорни мене міцніш до себе...
+Пречитав мене усю... Відчуй...
+І відпусти всі зорі в небо....`
+  },
+  {
+    title: "Космічна фантазія",
+    date: "",
+    text: `Тихо по зорям і по пульсарам
+Сотні парсек за спиною лишаєм.
+Джети назустріч тягнуть квазари,
+Ми ж обережно літаєм по краю.
+
+Може, давай, апарат свій відправим
+Прямо крізь джети до самого центру.
+Зверху подивимось, зліва та справа,
+Знімемо фото, отримаєм спектри.
+
+Зафільмуєм діру та яка там "погода"
+Ближче, ніж можем собі уявити.
+Буде у нас надзвичайна пригода!
+Лиш апарат доведеться лишити.
+
+Та і, можливо, залишимось ми
+І не розкажем пригоду цю світу.
+Лиш на Землі десь брехливії ЗМІ
+Скажуть усім, що ці вчені з привітом.
+
+До біса розмови. Слова неважливі.
+Нумо, разом перетнемо Усесвіт.
+Ти ж мені віриш? Це дійсно можливо.
+Чуєш, як кличе космічний нас шепіт.`
+  },
+  {
+    title: "Supernova",
+    date: "",
+    text: `Розлучились з тобою як друзі.
+Та як тільки над нами зорі
+Сяють в небі нічнім, прозорі,
+Мовчимо у смертельній тузі.
+
+Я ж і досі люблю страшенно...
+Ну, а може, ти моя звичка?
+А кохання, мов та дрібничка,
+Спалахнуло і зникло щемно.
+
+Ну, а може, я божевільна,
+Адже й досі не розумію,
+Як же ми зберегти не зуміли
+Все, що було між нами спільне.
+
+Все згоріло, немов наднова,
+Величезний яскравий спалах.
+Проте як би тебе не кохала,
+Ми окремо самотні знову.`
+  },
+  {
+    title: "Лети",
+    date: "",
+    text: `Лети... Відчуй, що ти живеш.
+Розправ у небі свої крила.
+Забудь про все, немає меж.
+Ти вільний і у цьому сила.
+
+Стань гордим птахом і лети.
+Тебе чекає синє небо.
+Лети і зможеш ти знайти,
+Де переливи нот, де щебет,
+
+Свою любов в далекім краю
+Розправ же крила і лети.
+Не бійся, що ти не впізнаєш,
+Що не досягнеш ти мети.
+
+Лети все вище над землею,
+Разом із вітром, над горами.
+Й колись ви будете із нею
+До зір літати вечорами.`
+  },
+  {
+    title: "Суомі",
+    date: "",
+    text: `Краса, говорять, швидкоплинна…
+Її життя подібне до зорі…
+Засяє й вибухне у мить єдину…
+Розвіє попіл вітер угорі…
+
+Та тут, здавалося, що вічна
+І недоторкана вона. Суомі…*
+Краса лісів та гір магічна…
+Гармонія в душі й у домі…
+
+Каамос**… Зорі… Й наче сон це…
+Лісами вкриті Скандинави…
+Безмежний простір… Опівнічне сонце…
+І тисячі озер заплави…
+
+Суомі… казка чи реальність?…
+Ти дарувала посмішку мені…
+Безмежжя… Дивна геніальність…
+Чарівний край далекої землі…`,
+    note: `*Суомі — Фінляндія
+**Каамос — північне (полярне) сяйво; полярна ніч в Лапландії (грудень–січень)`
+  },
+  {
+    title: "Вокзальна романтика",
+    date: "",
+    text: `Шалено серце билося у грудях,
+Здавалося, ось вистрибне в обійми твого,
+Та вже шляху назад не буде –
+Веде у даль моя дорога……
+
+Здавалося, огорнена я щастям…
+Здавалось, мрії всі збулися…
+Та тільки сльози навертались часто,
+Коли просив ти «Залишися…»
+
+Змінила вечір ніч холодна,
+Розклавши зорі у сузір'ях…
+От тільки козачки ці благородні
+Не скажуть, чи вчинила вірно……
+
+А швидкість потяга усе зростала,
+Лиш непорушними лишались зорі...
+Чому ж наш часу завжди так мало??…
+Ми ж, наче, стрілись тільки вчора…
+
+…Рука в руці. Я прошу «Відпусти…»
+Ти ж вписався в губи, мов востаннє…
+
+І ось вокзал… Без тебе до мети…
+Та обіцяю зберегти наше кохання.`
+  },
+  {
+    title: "Я вільна!…",
+    date: "",
+    text: `Я твердо вирішила з всім порвати.
+Та раптом ти… Розпався світ!…
+Моя душа теплом підтята
+Тепер не рветься вже в політ….
+
+Дощем спадала я донизу…
+І підіймалась з сонцем вверх.
+А ти ходив усе поблизу,
+І ніби й зараз ходиш десь.
+
+Я була вільна!… Я літала в небі…
+Крилом торкала ніжно хмар.
+Та тільки пригорнулася до тебе
+Як враз забула власний дар…
+
+Я вільна! Я жива! Ти чуєш?
+Не зупиняй політ думок!…
+Ти по землі весь час кочуєш.
+Я ж……поміж ластівок!…`
+  },
+  {
+    title: "Між тіней загублених днів",
+    date: "",
+    text: `Він дивився на світ якось дивно,
+У очах не горів вже вогонь,
+І на серці було якось зимно.
+Він забув теплоту тих долонь.
+
+Він забув, як щоранку цікаво
+Споглядав на усміхнену й сонну
+І приносив їй чашечку кави,
+Й ставив квіти на підвіконня..
+
+Він проходив по вулиці тихо
+Поміж тіней загублених днів,
+Але пам'ять збудила на лихо
+Те, що він так забути хотів.
+
+Він згадав її теплі долоні,
+Філіжаночку кави згадав,
+Свіжі квіти на підвіконні…
+І забуте кохання між справ.`
+  }
+];
+
+const TITLE   = "Кохання у зорях";
+const BYLINE  = "Олександра Ребриш";
+const NOTE    = "Вірші різних років.";
+const SRCTEXT = "poetryclub.com.ua";
+const SRCURL  = "https://www.poetryclub.com.ua/author.php?id=22794";
+
+/* --- аркуші: обкладинка, зміст, далі по одному віршу --- */
+const leaves = [];
+leaves.push({kind:"cover"});
+leaves.push({kind:"toc"});
+POEMS.forEach((p,i)=> leaves.push({kind:"poem", i}));
+if (leaves.length % 2) leaves.push({kind:"blank"});
+
+const book = document.getElementById("book");
+const posEl = document.getElementById("pos");
+const prevB = document.getElementById("prev");
+const nextB = document.getElementById("next");
+let spread = 0;
+const spreads = () => Math.ceil(leaves.length/2);
+
+function esc(s){ return s.replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c])); }
+
+function leafHTML(leaf, folio){
+  if (!leaf) return '<div class="leaf"></div>';
+  if (leaf.kind === "cover"){
+    return `<div class="leaf cover">
+              <div class="orn">✦</div>
+              <h1>${esc(TITLE)}</h1>
+              <div class="byline">${esc(BYLINE)}</div>
+              <p class="note">${esc(NOTE)}</p>
+              <p class="src"><a href="${SRCURL}" target="_blank" rel="noopener">${esc(SRCTEXT)} ↗</a></p>
+            </div>`;
+  }
+  if (leaf.kind === "toc"){
+    const items = POEMS.map((p,i)=>
+      `<li><button type="button" data-go="${i+2}">
+         <span class="t">${esc(p.title)}</span><span class="dots"></span><span class="pg">${i+3}</span>
+       </button></li>`).join("");
+    return `<div class="leaf toc"><h2>Зміст</h2><ol>${items}</ol><span class="folio">${folio}</span></div>`;
+  }
+  if (leaf.kind === "poem"){
+    const p = POEMS[leaf.i];
+    return `<div class="leaf"><article class="poem">
+              <h2>${esc(p.title)}</h2>
+              ${p.date ? `<div class="when">${esc(p.date)}</div>` : ""}
+              <div class="verse">${esc(p.text)}</div>
+              ${p.note ? `<div class="note">${esc(p.note)}</div>` : ""}
+            </article><span class="folio">${folio}</span></div>`;
+  }
+  return `<div class="leaf"><span class="folio">${folio}</span></div>`;
+}
+
+let busy = false;
+
+function paint(sp){
+  const l = sp*2, r = l+1;
+  book.innerHTML = leafHTML(leaves[l], l+1) + leafHTML(leaves[r], r+1)
+    + `<button class="corner l" type="button" aria-label="Назад"></button>`
+    + `<button class="corner r" type="button" aria-label="Далі"></button>`;
+  book.querySelectorAll("[data-go]").forEach(btn =>
+    btn.addEventListener("click", () => goTo(Math.floor(+btn.dataset.go/2))));
+  const cl = book.querySelector(".corner.l"), cr = book.querySelector(".corner.r");
+  cl.disabled = sp === 0;          cl.addEventListener("click", ()=>turn(-1));
+  cr.disabled = sp >= spreads()-1; cr.addEventListener("click", ()=>turn(1));
+}
+
+function status(sp){
+  posEl.textContent = `${sp+1} / ${spreads()}`;
+  prevB.disabled = busy || sp === 0;
+  nextB.disabled = busy || sp >= spreads()-1;
+}
+
+function render(){ paint(spread); status(spread); }
+
+/* one leaf swings over; its back is the page that lands face-up */
+function flipTo(target){
+  const fwd = target > spread;
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const narrow = window.matchMedia("(max-width: 820px)").matches;
+  if (reduce || narrow || Math.abs(target - spread) !== 1){
+    spread = target; render(); return;
+  }
+  busy = true; status(spread);
+
+  const curL = leaves[spread*2],   curR = leaves[spread*2+1];
+  const newL = leaves[target*2],   newR = leaves[target*2+1];
+
+  // what stays visible under the swinging leaf
+  if (fwd) book.innerHTML = leafHTML(curL, spread*2+1) + leafHTML(newR, target*2+2);
+  else     book.innerHTML = leafHTML(newL, target*2+1) + leafHTML(curR, spread*2+2);
+
+  const flip = document.createElement("div");
+  flip.className = "flip " + (fwd ? "fwd" : "bwd");
+  const frontLeaf = fwd ? curR : curL;
+  const backLeaf  = fwd ? newL : newR;
+  const frontNo   = fwd ? spread*2+2 : spread*2+1;
+  const backNo    = fwd ? target*2+1 : target*2+2;
+  flip.innerHTML =
+    `<div class="face front">${leafHTML(frontLeaf, frontNo)}</div>` +
+    `<div class="face back">${leafHTML(backLeaf, backNo)}</div>`;
+  book.appendChild(flip);
+
+  flip.getBoundingClientRect();        // force layout so the transition runs
+  requestAnimationFrame(()=> flip.classList.add("turned"));
+
+  const done = () => {
+    flip.removeEventListener("transitionend", done);
+    clearTimeout(fallback);
+    busy = false; spread = target; render();
+  };
+  flip.addEventListener("transitionend", done);
+  const fallback = setTimeout(done, 900);
+}
+
+function goTo(target){
+  if (busy || target === spread || target < 0 || target >= spreads()) return;
+  if (Math.abs(target - spread) === 1) flipTo(target);
+  else { spread = target; render(); }
+}
+
+function turn(d){ goTo(spread + d); }
+
+prevB.addEventListener("click", ()=>turn(-1));
+nextB.addEventListener("click", ()=>turn(1));
+document.addEventListener("keydown", e => {
+  if (e.key === "ArrowRight" || e.key === "PageDown"){ e.preventDefault(); turn(1); }
+  if (e.key === "ArrowLeft"  || e.key === "PageUp"){   e.preventDefault(); turn(-1); }
+});
+render();
+</script>
+</body>
+</html>
